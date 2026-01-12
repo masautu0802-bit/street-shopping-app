@@ -1,0 +1,44 @@
+// Config.swift.template
+// このファイルをConfig.swiftにコピーして、実際の値を設定してください
+
+import Foundation
+
+enum Config {
+    // MARK: - Supabase Configuration
+    
+    /// Supabase Project URL
+    /// 取得方法: Supabaseダッシュボード → Settings → API → Project URL
+    static let supabaseURL = "YOUR_SUPABASE_PROJECT_URL"
+    
+    /// Supabase Anon/Public Key
+    /// 取得方法: Supabaseダッシュボード → Settings → API → Project API keys → anon/public
+    static let supabaseAnonKey = "YOUR_SUPABASE_ANON_KEY"
+    
+    // MARK: - App Configuration
+    
+    /// アプリのバージョン
+    static let appVersion = "1.0.0"
+    
+    /// デバッグモード
+    #if DEBUG
+    static let isDebugMode = true
+    #else
+    static let isDebugMode = false
+    #endif
+    
+    // MARK: - API Configuration
+    
+    /// APIタイムアウト（秒）
+    static let apiTimeout: TimeInterval = 30.0
+    
+    /// ページネーションのデフォルトサイズ
+    static let defaultPageSize = 20
+    
+    // MARK: - Cache Configuration
+    
+    /// 画像キャッシュの最大メモリサイズ（バイト）
+    static let maxImageCacheMemorySize = 50_000_000 // 50 MB
+    
+    /// 画像キャッシュの最大ディスクサイズ（バイト）
+    static let maxImageCacheDiskSize = 100_000_000 // 100 MB
+}
