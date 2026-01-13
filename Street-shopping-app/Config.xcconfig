@@ -1,7 +1,3 @@
-// Config.xcconfig
-// このファイルをXcodeプロジェクトに追加してください
-// Build Configuration (Debug/Release) でこのファイルを選択してください
-
 SUPABASE_URL = https://sviwckxdtpfpyfxpznev.supabase.co
 SUPABASE_ANON_KEY = sb_publishable_2cl36QzGIbTvF7semh7Tag_BmNagm0k
 BETTER_AUTH_SECRET = xPL6MSFLouaX3gyMyTq1YRYysO1g1C2S

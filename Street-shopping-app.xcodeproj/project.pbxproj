@@ -6,8 +6,641 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4460F9732F166C2B0036C1B0 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 4460F9722F166C2B0036C1B0 /* Supabase */; };
+		4460F9752F166C2F0036C1B0 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 4460F9742F166C2F0036C1B0 /* Auth */; };
+		4460F97D2F166C480036C1B0 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 4460F97C2F166C480036C1B0 /* Storage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		442C32FC2F1535E800EA77A9 /* Street-shopping-app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Street-shopping-app.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4460F97E2F166C490036C1B0 /* libAWDProtobufBluetooth.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAWDProtobufBluetooth.tbd; path = usr/lib/libAWDProtobufBluetooth.tbd; sourceTree = SDKROOT; };
+		4460F97F2F166C490036C1B0 /* libedit.3.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libedit.3.0.tbd; path = usr/lib/libedit.3.0.tbd; sourceTree = SDKROOT; };
+		4460F9802F166C490036C1B0 /* libbsm.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbsm.tbd; path = usr/lib/libbsm.tbd; sourceTree = SDKROOT; };
+		4460F9812F166C490036C1B0 /* libglInterpose.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libglInterpose.tbd; path = usr/lib/libglInterpose.tbd; sourceTree = SDKROOT; };
+		4460F9822F166C490036C1B0 /* libswiftNetwork.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftNetwork.tbd; path = usr/lib/swift/libswiftNetwork.tbd; sourceTree = SDKROOT; };
+		4460F9832F166C490036C1B0 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
+		4460F9842F166C490036C1B0 /* GSS.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GSS.framework; path = System/Library/Frameworks/GSS.framework; sourceTree = SDKROOT; };
+		4460F9852F166C490036C1B0 /* libktrace.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libktrace.tbd; path = usr/lib/libktrace.tbd; sourceTree = SDKROOT; };
+		4460F9862F166C490036C1B0 /* libcoretls_cfhelpers.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcoretls_cfhelpers.tbd; path = usr/lib/libcoretls_cfhelpers.tbd; sourceTree = SDKROOT; };
+		4460F9872F166C490036C1B0 /* libafc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libafc.tbd; path = usr/lib/libafc.tbd; sourceTree = SDKROOT; };
+		4460F9882F166C490036C1B0 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
+		4460F9892F166C490036C1B0 /* LiveCommunicationKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LiveCommunicationKit.framework; path = System/Library/Frameworks/LiveCommunicationKit.framework; sourceTree = SDKROOT; };
+		4460F98A2F166C490036C1B0 /* libskit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libskit.tbd; path = usr/lib/libskit.tbd; sourceTree = SDKROOT; };
+		4460F98B2F166C490036C1B0 /* libCoreLSKD.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCoreLSKD.tbd; path = usr/lib/libCoreLSKD.tbd; sourceTree = SDKROOT; };
+		4460F98C2F166C490036C1B0 /* libARIServer.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libARIServer.tbd; path = usr/lib/libARIServer.tbd; sourceTree = SDKROOT; };
+		4460F98D2F166C490036C1B0 /* ReplayKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReplayKit.framework; path = System/Library/Frameworks/ReplayKit.framework; sourceTree = SDKROOT; };
+		4460F98E2F166C490036C1B0 /* libopenthread-rcp2.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libopenthread-rcp2.a"; path = "usr/lib/libopenthread-rcp2.a"; sourceTree = SDKROOT; };
+		4460F98F2F166C490036C1B0 /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
+		4460F9902F166C490036C1B0 /* libboringssl.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libboringssl.tbd; path = usr/lib/libboringssl.tbd; sourceTree = SDKROOT; };
+		4460F9912F166C490036C1B0 /* libffi-trampolines.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libffi-trampolines.tbd"; path = "Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/usr/lib/libffi-trampolines.tbd"; sourceTree = DEVELOPER_DIR; };
+		4460F9922F166C490036C1B0 /* libextension.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libextension.tbd; path = usr/lib/libextension.tbd; sourceTree = SDKROOT; };
+		4460F9932F166C490036C1B0 /* ACIPCBTLib.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = ACIPCBTLib.tbd; path = usr/lib/ACIPCBTLib.tbd; sourceTree = SDKROOT; };
+		4460F9942F166C490036C1B0 /* libAudioToolboxUtility.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAudioToolboxUtility.tbd; path = usr/lib/libAudioToolboxUtility.tbd; sourceTree = SDKROOT; };
+		4460F9952F166C490036C1B0 /* ModelIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ModelIO.framework; path = System/Library/Frameworks/ModelIO.framework; sourceTree = SDKROOT; };
+		4460F9962F166C490036C1B0 /* MetricKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetricKit.framework; path = System/Library/Frameworks/MetricKit.framework; sourceTree = SDKROOT; };
+		4460F9972F166C490036C1B0 /* ServicesAccountLinking.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServicesAccountLinking.framework; path = System/Library/Frameworks/ServicesAccountLinking.framework; sourceTree = SDKROOT; };
+		4460F9982F166C490036C1B0 /* CoreMediaIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMediaIO.framework; path = System/Library/Frameworks/CoreMediaIO.framework; sourceTree = SDKROOT; };
+		4460F9992F166C490036C1B0 /* RelevanceKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RelevanceKit.framework; path = System/Library/Frameworks/RelevanceKit.framework; sourceTree = SDKROOT; };
+		4460F99A2F166C490036C1B0 /* libswiftCompatibilitySpan.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCompatibilitySpan.tbd; path = usr/lib/swift/libswiftCompatibilitySpan.tbd; sourceTree = SDKROOT; };
+		4460F99B2F166C490036C1B0 /* libSystem.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSystem.tbd; path = usr/lib/libSystem.tbd; sourceTree = SDKROOT; };
+		4460F99C2F166C490036C1B0 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		4460F99D2F166C490036C1B0 /* BackgroundTasks.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BackgroundTasks.framework; path = System/Library/Frameworks/BackgroundTasks.framework; sourceTree = SDKROOT; };
+		4460F99E2F166C490036C1B0 /* libCTGreenTeaLogger.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCTGreenTeaLogger.tbd; path = usr/lib/libCTGreenTeaLogger.tbd; sourceTree = SDKROOT; };
+		4460F99F2F166C490036C1B0 /* SceneKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SceneKit.framework; path = System/Library/Frameworks/SceneKit.framework; sourceTree = SDKROOT; };
+		4460F9A02F166C490036C1B0 /* libauthinstall.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libauthinstall.tbd; path = usr/lib/libauthinstall.tbd; sourceTree = SDKROOT; };
+		4460F9A12F166C490036C1B0 /* libmd.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmd.tbd; path = usr/lib/libmd.tbd; sourceTree = SDKROOT; };
+		4460F9A22F166C490036C1B0 /* MatterSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MatterSupport.framework; path = System/Library/Frameworks/MatterSupport.framework; sourceTree = SDKROOT; };
+		4460F9A32F166C490036C1B0 /* CoreAudioTypes.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudioTypes.framework; path = System/Library/Frameworks/CoreAudioTypes.framework; sourceTree = SDKROOT; };
+		4460F9A42F166C490036C1B0 /* libswiftSpriteKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSpriteKit.tbd; path = usr/lib/swift/libswiftSpriteKit.tbd; sourceTree = SDKROOT; };
+		4460F9A52F166C490036C1B0 /* libARI.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libARI.tbd; path = usr/lib/libARI.tbd; sourceTree = SDKROOT; };
+		4460F9A62F166C490036C1B0 /* libswiftSystem_Foundation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSystem_Foundation.tbd; path = usr/lib/swift/libswiftSystem_Foundation.tbd; sourceTree = SDKROOT; };
+		4460F9A72F166C490036C1B0 /* Twitter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Twitter.framework; path = System/Library/Frameworks/Twitter.framework; sourceTree = SDKROOT; };
+		4460F9A82F166C490036C1B0 /* AppMigrationKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppMigrationKit.framework; path = System/Library/Frameworks/AppMigrationKit.framework; sourceTree = SDKROOT; };
+		4460F9A92F166C490036C1B0 /* libllvm-flatbuffers.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libllvm-flatbuffers.tbd"; path = "usr/lib/libllvm-flatbuffers.tbd"; sourceTree = SDKROOT; };
+		4460F9AA2F166C490036C1B0 /* libAmber.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAmber.tbd; path = usr/lib/libAmber.tbd; sourceTree = SDKROOT; };
+		4460F9AB2F166C490036C1B0 /* libSystem_asan.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSystem_asan.tbd; path = usr/lib/libSystem_asan.tbd; sourceTree = SDKROOT; };
+		4460F9AC2F166C490036C1B0 /* libNFC_Comet.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libNFC_Comet.tbd; path = usr/lib/libNFC_Comet.tbd; sourceTree = SDKROOT; };
+		4460F9AD2F166C490036C1B0 /* libIOACIPC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libIOACIPC.tbd; path = usr/lib/libIOACIPC.tbd; sourceTree = SDKROOT; };
+		4460F9AE2F166C490036C1B0 /* StoreKitTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKitTest.framework; path = Platforms/iPhoneOS.platform/Developer/Library/Frameworks/StoreKitTest.framework; sourceTree = DEVELOPER_DIR; };
+		4460F9AF2F166C490036C1B0 /* Intents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Intents.framework; path = System/Library/Frameworks/Intents.framework; sourceTree = SDKROOT; };
+		4460F9B02F166C490036C1B0 /* libate.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libate.tbd; path = usr/lib/libate.tbd; sourceTree = SDKROOT; };
+		4460F9B12F166C490036C1B0 /* libswift_stdio.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_stdio.tbd; path = usr/lib/swift/libswift_stdio.tbd; sourceTree = SDKROOT; };
+		4460F9B22F166C490036C1B0 /* libncurses.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libncurses.tbd; path = usr/lib/libncurses.tbd; sourceTree = SDKROOT; };
+		4460F9B32F166C490036C1B0 /* SpriteKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SpriteKit.framework; path = System/Library/Frameworks/SpriteKit.framework; sourceTree = SDKROOT; };
+		4460F9B42F166C490036C1B0 /* WirelessInsights.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WirelessInsights.framework; path = System/Library/Frameworks/WirelessInsights.framework; sourceTree = SDKROOT; };
+		4460F9B52F166C490036C1B0 /* CarKey.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CarKey.framework; path = System/Library/Frameworks/CarKey.framework; sourceTree = SDKROOT; };
+		4460F9B62F166C490036C1B0 /* libobjc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libobjc.tbd; path = usr/lib/libobjc.tbd; sourceTree = SDKROOT; };
+		4460F9B72F166C490036C1B0 /* libswiftAVFoundation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftAVFoundation.tbd; path = usr/lib/swift/libswiftAVFoundation.tbd; sourceTree = SDKROOT; };
+		4460F9B82F166C490036C1B0 /* libAWDSupportFramework.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAWDSupportFramework.tbd; path = usr/lib/libAWDSupportFramework.tbd; sourceTree = SDKROOT; };
+		4460F9B92F166C490036C1B0 /* CoreMIDI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMIDI.framework; path = System/Library/Frameworks/CoreMIDI.framework; sourceTree = SDKROOT; };
+		4460F9BA2F166C490036C1B0 /* ExternalAccessory.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ExternalAccessory.framework; path = System/Library/Frameworks/ExternalAccessory.framework; sourceTree = SDKROOT; };
+		4460F9BB2F166C490036C1B0 /* MessageUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MessageUI.framework; path = System/Library/Frameworks/MessageUI.framework; sourceTree = SDKROOT; };
+		4460F9BC2F166C490036C1B0 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		4460F9BD2F166C490036C1B0 /* libllvm-lmdb.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libllvm-lmdb.dylib"; path = "usr/lib/libllvm-lmdb.dylib"; sourceTree = SDKROOT; };
+		4460F9BE2F166C490036C1B0 /* libm.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libm.tbd; path = usr/lib/libm.tbd; sourceTree = SDKROOT; };
+		4460F9BF2F166C490036C1B0 /* libswiftUniformTypeIdentifiers.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftUniformTypeIdentifiers.tbd; path = usr/lib/swift/libswiftUniformTypeIdentifiers.tbd; sourceTree = SDKROOT; };
+		4460F9C02F166C490036C1B0 /* libSCLM.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSCLM.tbd; path = usr/lib/libSCLM.tbd; sourceTree = SDKROOT; };
+		4460F9C12F166C490036C1B0 /* PushToTalk.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PushToTalk.framework; path = System/Library/Frameworks/PushToTalk.framework; sourceTree = SDKROOT; };
+		4460F9C22F166C490036C1B0 /* libFDRDecode.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libFDRDecode.tbd; path = usr/lib/libFDRDecode.tbd; sourceTree = SDKROOT; };
+		4460F9C32F166C490036C1B0 /* libswiftsimd.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftsimd.tbd; path = usr/lib/swift/libswiftsimd.tbd; sourceTree = SDKROOT; };
+		4460F9C42F166C490036C1B0 /* libswiftCallKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCallKit.tbd; path = usr/lib/swift/libswiftCallKit.tbd; sourceTree = SDKROOT; };
+		4460F9C52F166C490036C1B0 /* AppleConvergedTransport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = AppleConvergedTransport.tbd; path = usr/lib/AppleConvergedTransport.tbd; sourceTree = SDKROOT; };
+		4460F9C62F166C490036C1B0 /* GameKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameKit.framework; path = System/Library/Frameworks/GameKit.framework; sourceTree = SDKROOT; };
+		4460F9C72F166C490036C1B0 /* libNFC_HAL.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libNFC_HAL.tbd; path = usr/lib/libNFC_HAL.tbd; sourceTree = SDKROOT; };
+		4460F9C82F166C490036C1B0 /* libmenu.5.4.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmenu.5.4.tbd; path = usr/lib/libmenu.5.4.tbd; sourceTree = SDKROOT; };
+		4460F9C92F166C490036C1B0 /* libswiftUIKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftUIKit.tbd; path = usr/lib/swift/libswiftUIKit.tbd; sourceTree = SDKROOT; };
+		4460F9CA2F166C490036C1B0 /* AssetsLibrary.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AssetsLibrary.framework; path = System/Library/Frameworks/AssetsLibrary.framework; sourceTree = SDKROOT; };
+		4460F9CB2F166C490036C1B0 /* AudioUnit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioUnit.framework; path = System/Library/Frameworks/AudioUnit.framework; sourceTree = SDKROOT; };
+		4460F9CC2F166C490036C1B0 /* libETLDLOADCoreDumpDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLDLOADCoreDumpDynamic.tbd; path = usr/lib/libETLDLOADCoreDumpDynamic.tbd; sourceTree = SDKROOT; };
+		4460F9CD2F166C490036C1B0 /* libswiftPencilKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftPencilKit.tbd; path = usr/lib/swift/libswiftPencilKit.tbd; sourceTree = SDKROOT; };
+		4460F9CE2F166C490036C1B0 /* liblzma.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = liblzma.tbd; path = usr/lib/liblzma.tbd; sourceTree = SDKROOT; };
+		4460F9CF2F166C490036C1B0 /* libz.1.1.3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.1.1.3.tbd; path = usr/lib/libz.1.1.3.tbd; sourceTree = SDKROOT; };
+		4460F9D02F166C490036C1B0 /* TranslationUIProvider.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = TranslationUIProvider.framework; path = System/Library/Frameworks/TranslationUIProvider.framework; sourceTree = SDKROOT; };
+		4460F9D12F166C490036C1B0 /* libindus.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libindus.tbd; path = usr/lib/libindus.tbd; sourceTree = SDKROOT; };
+		4460F9D22F166C490036C1B0 /* libswiftCoreAudio.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreAudio.tbd; path = usr/lib/swift/libswiftCoreAudio.tbd; sourceTree = SDKROOT; };
+		4460F9D32F166C490036C1B0 /* _Testing_Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = _Testing_Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/Library/Frameworks/_Testing_Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		4460F9D42F166C490036C1B0 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		4460F9D52F166C490036C1B0 /* CarPlay.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CarPlay.framework; path = System/Library/Frameworks/CarPlay.framework; sourceTree = SDKROOT; };
+		4460F9D62F166C490036C1B0 /* CoreAudioKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudioKit.framework; path = System/Library/Frameworks/CoreAudioKit.framework; sourceTree = SDKROOT; };
+		4460F9D72F166C490036C1B0 /* GameController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameController.framework; path = System/Library/Frameworks/GameController.framework; sourceTree = SDKROOT; };
+		4460F9D82F166C490036C1B0 /* SensitiveContentAnalysis.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SensitiveContentAnalysis.framework; path = System/Library/Frameworks/SensitiveContentAnalysis.framework; sourceTree = SDKROOT; };
+		4460F9D92F166C490036C1B0 /* libcryptex_interface.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcryptex_interface.tbd; path = usr/lib/libcryptex_interface.tbd; sourceTree = SDKROOT; };
+		4460F9DA2F166C490036C1B0 /* libFosl_dynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libFosl_dynamic.tbd; path = usr/lib/libFosl_dynamic.tbd; sourceTree = SDKROOT; };
+		4460F9DB2F166C490036C1B0 /* libswiftSpatial.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSpatial.tbd; path = usr/lib/swift/libswiftSpatial.tbd; sourceTree = SDKROOT; };
+		4460F9DC2F166C490036C1B0 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		4460F9DD2F166C490036C1B0 /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		4460F9DE2F166C490036C1B0 /* libswift_Builtin_float.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_Builtin_float.tbd; path = usr/lib/swift/libswift_Builtin_float.tbd; sourceTree = SDKROOT; };
+		4460F9DF2F166C490036C1B0 /* WiFiAware.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WiFiAware.framework; path = System/Library/Frameworks/WiFiAware.framework; sourceTree = SDKROOT; };
+		4460F9E02F166C490036C1B0 /* libswiftExtensionFoundation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftExtensionFoundation.tbd; path = usr/lib/swift/libswiftExtensionFoundation.tbd; sourceTree = SDKROOT; };
+		4460F9E12F166C490036C1B0 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
+		4460F9E22F166C490036C1B0 /* libDHCPServer.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libDHCPServer.tbd; path = usr/lib/libDHCPServer.tbd; sourceTree = SDKROOT; };
+		4460F9E32F166C490036C1B0 /* libncurses.5.4.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libncurses.5.4.tbd; path = usr/lib/libncurses.5.4.tbd; sourceTree = SDKROOT; };
+		4460F9E42F166C490036C1B0 /* libexslt.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libexslt.0.tbd; path = usr/lib/libexslt.0.tbd; sourceTree = SDKROOT; };
+		4460F9E52F166C490036C1B0 /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
+		4460F9E62F166C490036C1B0 /* AVRouting.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVRouting.framework; path = System/Library/Frameworks/AVRouting.framework; sourceTree = SDKROOT; };
+		4460F9E72F166C490036C1B0 /* libBASupport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBASupport.tbd; path = usr/lib/libBASupport.tbd; sourceTree = SDKROOT; };
+		4460F9E82F166C490036C1B0 /* libedit.2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libedit.2.tbd; path = usr/lib/libedit.2.tbd; sourceTree = SDKROOT; };
+		4460F9E92F166C490036C1B0 /* libAWDProtobufFacetime.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAWDProtobufFacetime.tbd; path = usr/lib/libAWDProtobufFacetime.tbd; sourceTree = SDKROOT; };
+		4460F9EA2F166C490036C1B0 /* libICEClient.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libICEClient.tbd; path = usr/lib/libICEClient.tbd; sourceTree = SDKROOT; };
+		4460F9EB2F166C490036C1B0 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		4460F9EC2F166C490036C1B0 /* libbsm.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbsm.0.tbd; path = usr/lib/libbsm.0.tbd; sourceTree = SDKROOT; };
+		4460F9ED2F166C490036C1B0 /* libmorphun.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmorphun.tbd; path = usr/lib/libmorphun.tbd; sourceTree = SDKROOT; };
+		4460F9EE2F166C490036C1B0 /* libxml2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxml2.tbd; path = usr/lib/libxml2.tbd; sourceTree = SDKROOT; };
+		4460F9EF2F166C490036C1B0 /* libBasebandCommandDriversARI.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandCommandDriversARI.tbd; path = usr/lib/libBasebandCommandDriversARI.tbd; sourceTree = SDKROOT; };
+		4460F9F02F166C490036C1B0 /* DeclaredAgeRange.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeclaredAgeRange.framework; path = System/Library/Frameworks/DeclaredAgeRange.framework; sourceTree = SDKROOT; };
+		4460F9F12F166C490036C1B0 /* libViewDebuggerSupport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libViewDebuggerSupport.tbd; path = usr/lib/libViewDebuggerSupport.tbd; sourceTree = SDKROOT; };
+		4460F9F22F166C490036C1B0 /* Python3.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Python3.framework; path = Library/Frameworks/Python3.framework; sourceTree = DEVELOPER_DIR; };
+		4460F9F32F166C490036C1B0 /* libswiftCompression.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCompression.tbd; path = usr/lib/swift/libswiftCompression.tbd; sourceTree = SDKROOT; };
+		4460F9F42F166C4A0036C1B0 /* libswiftGLKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftGLKit.tbd; path = usr/lib/swift/libswiftGLKit.tbd; sourceTree = SDKROOT; };
+		4460F9F52F166C4A0036C1B0 /* libswiftMetal.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftMetal.tbd; path = usr/lib/swift/libswiftMetal.tbd; sourceTree = SDKROOT; };
+		4460F9F62F166C4A0036C1B0 /* libSLAMDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSLAMDynamic.tbd; path = usr/lib/libSLAMDynamic.tbd; sourceTree = SDKROOT; };
+		4460F9F72F166C4A0036C1B0 /* libz.1.2.11.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.1.2.11.tbd; path = usr/lib/libz.1.2.11.tbd; sourceTree = SDKROOT; };
+		4460F9F82F166C4A0036C1B0 /* LiveExecutionResultsRuntime.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LiveExecutionResultsRuntime.framework; path = usr/lib/swift/playgrounds/LiveExecutionResultsRuntime.framework; sourceTree = SDKROOT; };
+		4460F9F92F166C4A0036C1B0 /* libipsec.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libipsec.tbd; path = usr/lib/libipsec.tbd; sourceTree = SDKROOT; };
+		4460F9FA2F166C4A0036C1B0 /* libSoftwareUpdateSSO.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSoftwareUpdateSSO.tbd; path = usr/lib/libSoftwareUpdateSSO.tbd; sourceTree = SDKROOT; };
+		4460F9FB2F166C4A0036C1B0 /* libswiftSoundAnalysis_Private.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSoundAnalysis_Private.tbd; path = usr/lib/swift/libswiftSoundAnalysis_Private.tbd; sourceTree = SDKROOT; };
+		4460F9FC2F166C4A0036C1B0 /* MediaPlayer.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaPlayer.framework; path = System/Library/Frameworks/MediaPlayer.framework; sourceTree = SDKROOT; };
+		4460F9FD2F166C4A0036C1B0 /* libAppleEXR.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAppleEXR.tbd; path = usr/lib/libAppleEXR.tbd; sourceTree = SDKROOT; };
+		4460F9FE2F166C4A0036C1B0 /* libParallelCompression.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libParallelCompression.tbd; path = usr/lib/libParallelCompression.tbd; sourceTree = SDKROOT; };
+		4460F9FF2F166C4A0036C1B0 /* PaperKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PaperKit.framework; path = System/Library/Frameworks/PaperKit.framework; sourceTree = SDKROOT; };
+		4460FA002F166C4A0036C1B0 /* libmobileassetd.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmobileassetd.tbd; path = usr/lib/libmobileassetd.tbd; sourceTree = SDKROOT; };
+		4460FA012F166C4A0036C1B0 /* libsbuf.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsbuf.tbd; path = usr/lib/libsbuf.tbd; sourceTree = SDKROOT; };
+		4460FA022F166C4A0036C1B0 /* libBasebandManagerDAL.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandManagerDAL.tbd; path = usr/lib/libBasebandManagerDAL.tbd; sourceTree = SDKROOT; };
+		4460FA032F166C4A0036C1B0 /* libswiftAssetsLibrary.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftAssetsLibrary.tbd; path = usr/lib/swift/libswiftAssetsLibrary.tbd; sourceTree = SDKROOT; };
+		4460FA042F166C4A0036C1B0 /* PushKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PushKit.framework; path = System/Library/Frameworks/PushKit.framework; sourceTree = SDKROOT; };
+		4460FA052F166C4A0036C1B0 /* libRemoteTelephonyTransport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libRemoteTelephonyTransport.tbd; path = usr/lib/libRemoteTelephonyTransport.tbd; sourceTree = SDKROOT; };
+		4460FA062F166C4A0036C1B0 /* libiconv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libiconv.tbd; path = usr/lib/libiconv.tbd; sourceTree = SDKROOT; };
+		4460FA072F166C4A0036C1B0 /* libMIPCSdk.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMIPCSdk.tbd; path = usr/lib/libMIPCSdk.tbd; sourceTree = SDKROOT; };
+		4460FA082F166C4A0036C1B0 /* libAWDProtobufFacetimeiMessage.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAWDProtobufFacetimeiMessage.tbd; path = usr/lib/libAWDProtobufFacetimeiMessage.tbd; sourceTree = SDKROOT; };
+		4460FA092F166C4A0036C1B0 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		4460FA0A2F166C4A0036C1B0 /* libBKDM1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBKDM1.tbd; path = usr/lib/libBKDM1.tbd; sourceTree = SDKROOT; };
+		4460FA0B2F166C4A0036C1B0 /* libbz2.1.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbz2.1.0.tbd; path = usr/lib/libbz2.1.0.tbd; sourceTree = SDKROOT; };
+		4460FA0C2F166C4A0036C1B0 /* libxslt.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxslt.tbd; path = usr/lib/libxslt.tbd; sourceTree = SDKROOT; };
+		4460FA0D2F166C4A0036C1B0 /* libnwswifttls.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libnwswifttls.tbd; path = usr/lib/libnwswifttls.tbd; sourceTree = SDKROOT; };
+		4460FA0E2F166C4A0036C1B0 /* librealtime_safety.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = librealtime_safety.tbd; path = usr/lib/librealtime_safety.tbd; sourceTree = SDKROOT; };
+		4460FA0F2F166C4A0036C1B0 /* AppIntents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppIntents.framework; path = System/Library/Frameworks/AppIntents.framework; sourceTree = SDKROOT; };
+		4460FA102F166C4A0036C1B0 /* libBBUpdaterDynamic_stubs.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBBUpdaterDynamic_stubs.tbd; path = usr/lib/libBBUpdaterDynamic_stubs.tbd; sourceTree = SDKROOT; };
+		4460FA112F166C4A0036C1B0 /* libxo.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxo.tbd; path = usr/lib/libxo.tbd; sourceTree = SDKROOT; };
+		4460FA122F166C4A0036C1B0 /* Accessibility.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accessibility.framework; path = System/Library/Frameworks/Accessibility.framework; sourceTree = SDKROOT; };
+		4460FA132F166C4A0036C1B0 /* libmis.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmis.tbd; path = usr/lib/libmis.tbd; sourceTree = SDKROOT; };
+		4460FA142F166C4A0036C1B0 /* libllvm-flatbuffers.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libllvm-flatbuffers.dylib"; path = "usr/lib/libllvm-flatbuffers.dylib"; sourceTree = SDKROOT; };
+		4460FA152F166C4A0036C1B0 /* libPPM.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libPPM.tbd; path = usr/lib/libPPM.tbd; sourceTree = SDKROOT; };
+		4460FA162F166C4A0036C1B0 /* libswiftunistd.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftunistd.tbd; path = usr/lib/swift/libswiftunistd.tbd; sourceTree = SDKROOT; };
+		4460FA172F166C4A0036C1B0 /* VisualIntelligence.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VisualIntelligence.framework; path = System/Library/Frameworks/VisualIntelligence.framework; sourceTree = SDKROOT; };
+		4460FA182F166C4A0036C1B0 /* libAudioIssueDetector.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAudioIssueDetector.tbd; path = usr/lib/libAudioIssueDetector.tbd; sourceTree = SDKROOT; };
+		4460FA192F166C4A0036C1B0 /* libedit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libedit.tbd; path = usr/lib/libedit.tbd; sourceTree = SDKROOT; };
+		4460FA1A2F166C4A0036C1B0 /* libhvf.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libhvf.tbd; path = usr/lib/libhvf.tbd; sourceTree = SDKROOT; };
+		4460FA1B2F166C4A0036C1B0 /* libutil.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libutil.tbd; path = usr/lib/libutil.tbd; sourceTree = SDKROOT; };
+		4460FA1C2F166C4A0036C1B0 /* CryptoTokenKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CryptoTokenKit.framework; path = System/Library/Frameworks/CryptoTokenKit.framework; sourceTree = SDKROOT; };
+		4460FA1D2F166C4A0036C1B0 /* libBasebandSharedServices.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandSharedServices.tbd; path = usr/lib/libBasebandSharedServices.tbd; sourceTree = SDKROOT; };
+		4460FA1E2F166C4A0036C1B0 /* libexpat.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libexpat.1.tbd; path = usr/lib/libexpat.1.tbd; sourceTree = SDKROOT; };
+		4460FA1F2F166C4A0036C1B0 /* libQMIParserDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libQMIParserDynamic.tbd; path = usr/lib/libQMIParserDynamic.tbd; sourceTree = SDKROOT; };
+		4460FA202F166C4A0036C1B0 /* libexslt.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libexslt.tbd; path = usr/lib/libexslt.tbd; sourceTree = SDKROOT; };
+		4460FA212F166C4A0036C1B0 /* OSLog.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OSLog.framework; path = System/Library/Frameworks/OSLog.framework; sourceTree = SDKROOT; };
+		4460FA222F166C4A0036C1B0 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		4460FA232F166C4A0036C1B0 /* libInFieldCollection.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libInFieldCollection.tbd; path = usr/lib/libInFieldCollection.tbd; sourceTree = SDKROOT; };
+		4460FA242F166C4A0036C1B0 /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		4460FA252F166C4A0036C1B0 /* libapple_nghttp2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libapple_nghttp2.tbd; path = usr/lib/libapple_nghttp2.tbd; sourceTree = SDKROOT; };
+		4460FA262F166C4A0036C1B0 /* libolaf.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libolaf.tbd; path = usr/lib/libolaf.tbd; sourceTree = SDKROOT; };
+		4460FA272F166C4A0036C1B0 /* AccessorySetupKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AccessorySetupKit.framework; path = System/Library/Frameworks/AccessorySetupKit.framework; sourceTree = SDKROOT; };
+		4460FA282F166C4A0036C1B0 /* libReverseProxyDevice.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libReverseProxyDevice.tbd; path = usr/lib/libReverseProxyDevice.tbd; sourceTree = SDKROOT; };
+		4460FA292F166C4A0036C1B0 /* libETLSAHDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLSAHDynamic.tbd; path = usr/lib/libETLSAHDynamic.tbd; sourceTree = SDKROOT; };
+		4460FA2A2F166C4A0036C1B0 /* LinkPresentation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LinkPresentation.framework; path = System/Library/Frameworks/LinkPresentation.framework; sourceTree = SDKROOT; };
+		4460FA2B2F166C4A0036C1B0 /* StickerKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StickerKit.framework; path = System/Library/Frameworks/StickerKit.framework; sourceTree = SDKROOT; };
+		4460FA2C2F166C4A0036C1B0 /* libTiSerialFlasher.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTiSerialFlasher.tbd; path = usr/lib/libTiSerialFlasher.tbd; sourceTree = SDKROOT; };
+		4460FA2D2F166C4A0036C1B0 /* libCoreEntitlements_V2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCoreEntitlements_V2.tbd; path = usr/lib/libCoreEntitlements_V2.tbd; sourceTree = SDKROOT; };
+		4460FA2E2F166C4A0036C1B0 /* libsandbox.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsandbox.tbd; path = usr/lib/libsandbox.tbd; sourceTree = SDKROOT; };
+		4460FA2F2F166C4A0036C1B0 /* ExtensionFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ExtensionFoundation.framework; path = System/Library/Frameworks/ExtensionFoundation.framework; sourceTree = SDKROOT; };
+		4460FA302F166C4A0036C1B0 /* libmrc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmrc.tbd; path = usr/lib/libmrc.tbd; sourceTree = SDKROOT; };
+		4460FA312F166C4A0036C1B0 /* libswiftObservation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftObservation.tbd; path = usr/lib/swift/libswiftObservation.tbd; sourceTree = SDKROOT; };
+		4460FA322F166C4A0036C1B0 /* libPCITransport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libPCITransport.tbd; path = usr/lib/libPCITransport.tbd; sourceTree = SDKROOT; };
+		4460FA332F166C4A0036C1B0 /* libswiftCryptoTokenKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCryptoTokenKit.tbd; path = usr/lib/swift/libswiftCryptoTokenKit.tbd; sourceTree = SDKROOT; };
+		4460FA342F166C4A0036C1B0 /* ScreenTime.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenTime.framework; path = System/Library/Frameworks/ScreenTime.framework; sourceTree = SDKROOT; };
+		4460FA352F166C4A0036C1B0 /* CoreLocationUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocationUI.framework; path = System/Library/Frameworks/CoreLocationUI.framework; sourceTree = SDKROOT; };
+		4460FA362F166C4A0036C1B0 /* libinfo.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libinfo.tbd; path = usr/lib/libinfo.tbd; sourceTree = SDKROOT; };
+		4460FA372F166C4A0036C1B0 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		4460FA382F166C4A0036C1B0 /* libswift_DarwinFoundation1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_DarwinFoundation1.tbd; path = usr/lib/swift/libswift_DarwinFoundation1.tbd; sourceTree = SDKROOT; };
+		4460FA392F166C4A0036C1B0 /* libSystem.B.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSystem.B.tbd; path = usr/lib/libSystem.B.tbd; sourceTree = SDKROOT; };
+		4460FA3A2F166C4A0036C1B0 /* Testing.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Testing.framework; path = Platforms/iPhoneOS.platform/Developer/Library/Frameworks/Testing.framework; sourceTree = DEVELOPER_DIR; };
+		4460FA3B2F166C4A0036C1B0 /* libmenu.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmenu.tbd; path = usr/lib/libmenu.tbd; sourceTree = SDKROOT; };
+		4460FA3C2F166C4A0036C1B0 /* libsqlite3.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.0.tbd; path = usr/lib/libsqlite3.0.tbd; sourceTree = SDKROOT; };
+		4460FA3D2F166C4A0036C1B0 /* XCUIAutomation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCUIAutomation.framework; path = Platforms/iPhoneOS.platform/Developer/Library/Frameworks/XCUIAutomation.framework; sourceTree = DEVELOPER_DIR; };
+		4460FA3E2F166C4A0036C1B0 /* libDHCPServer.A.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libDHCPServer.A.tbd; path = usr/lib/libDHCPServer.A.tbd; sourceTree = SDKROOT; };
+		4460FA3F2F166C4A0036C1B0 /* libMobileCheckpoint.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMobileCheckpoint.tbd; path = usr/lib/libMobileCheckpoint.tbd; sourceTree = SDKROOT; };
+		4460FA402F166C4A0036C1B0 /* libAccessibility.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAccessibility.tbd; path = usr/lib/libAccessibility.tbd; sourceTree = SDKROOT; };
+		4460FA412F166C4A0036C1B0 /* libswiftMetalKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftMetalKit.tbd; path = usr/lib/swift/libswiftMetalKit.tbd; sourceTree = SDKROOT; };
+		4460FA422F166C4A0036C1B0 /* CoreTransferable.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreTransferable.framework; path = System/Library/Frameworks/CoreTransferable.framework; sourceTree = SDKROOT; };
+		4460FA432F166C4A0036C1B0 /* libsysdiagnose.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsysdiagnose.tbd; path = usr/lib/libsysdiagnose.tbd; sourceTree = SDKROOT; };
+		4460FA442F166C4A0036C1B0 /* MetalFX.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalFX.framework; path = System/Library/Frameworks/MetalFX.framework; sourceTree = SDKROOT; };
+		4460FA452F166C4A0036C1B0 /* WeatherKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WeatherKit.framework; path = System/Library/Frameworks/WeatherKit.framework; sourceTree = SDKROOT; };
+		4460FA462F166C4A0036C1B0 /* IdentityLookupUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IdentityLookupUI.framework; path = System/Library/Frameworks/IdentityLookupUI.framework; sourceTree = SDKROOT; };
+		4460FA472F166C4A0036C1B0 /* libcharset.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcharset.tbd; path = usr/lib/libcharset.tbd; sourceTree = SDKROOT; };
+		4460FA482F166C4A0036C1B0 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = SDKROOT; };
+		4460FA492F166C4A0036C1B0 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		4460FA4A2F166C4A0036C1B0 /* MusicKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MusicKit.framework; path = System/Library/Frameworks/MusicKit.framework; sourceTree = SDKROOT; };
+		4460FA4B2F166C4A0036C1B0 /* libIOACIPCBB.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libIOACIPCBB.tbd; path = usr/lib/libIOACIPCBB.tbd; sourceTree = SDKROOT; };
+		4460FA4C2F166C4A0036C1B0 /* DeviceDiscoveryExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceDiscoveryExtension.framework; path = System/Library/Frameworks/DeviceDiscoveryExtension.framework; sourceTree = SDKROOT; };
+		4460FA4D2F166C4A0036C1B0 /* libBKDM2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBKDM2.tbd; path = usr/lib/libBKDM2.tbd; sourceTree = SDKROOT; };
+		4460FA4E2F166C4A0036C1B0 /* Social.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Social.framework; path = System/Library/Frameworks/Social.framework; sourceTree = SDKROOT; };
+		4460FA4F2F166C4A0036C1B0 /* EventKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKitUI.framework; path = System/Library/Frameworks/EventKitUI.framework; sourceTree = SDKROOT; };
+		4460FA502F166C4A0036C1B0 /* liblockdown.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = liblockdown.tbd; path = usr/lib/liblockdown.tbd; sourceTree = SDKROOT; };
+		4460FA512F166C4A0036C1B0 /* GLKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GLKit.framework; path = System/Library/Frameworks/GLKit.framework; sourceTree = SDKROOT; };
+		4460FA522F166C4A0036C1B0 /* libc++polyfills.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libc++polyfills.a"; path = "usr/lib/libc++polyfills.a"; sourceTree = SDKROOT; };
+		4460FA532F166C4B0036C1B0 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		4460FA542F166C4B0036C1B0 /* libSecureMAHelper.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSecureMAHelper.tbd; path = usr/lib/libSecureMAHelper.tbd; sourceTree = SDKROOT; };
+		4460FA552F166C4B0036C1B0 /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
+		4460FA562F166C4B0036C1B0 /* liblangid.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = liblangid.tbd; path = usr/lib/liblangid.tbd; sourceTree = SDKROOT; };
+		4460FA572F166C4B0036C1B0 /* libHSFilerDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libHSFilerDynamic.tbd; path = usr/lib/libHSFilerDynamic.tbd; sourceTree = SDKROOT; };
+		4460FA582F166C4B0036C1B0 /* libswiftFoundation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftFoundation.tbd; path = usr/lib/swift/libswiftFoundation.tbd; sourceTree = SDKROOT; };
+		4460FA592F166C4B0036C1B0 /* libswiftVideoToolbox.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftVideoToolbox.tbd; path = usr/lib/swift/libswiftVideoToolbox.tbd; sourceTree = SDKROOT; };
+		4460FA5A2F166C4B0036C1B0 /* OpenAL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenAL.framework; path = System/Library/Frameworks/OpenAL.framework; sourceTree = SDKROOT; };
+		4460FA5B2F166C4B0036C1B0 /* PermissionKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PermissionKit.framework; path = System/Library/Frameworks/PermissionKit.framework; sourceTree = SDKROOT; };
+		4460FA5C2F166C4B0036C1B0 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		4460FA5D2F166C4B0036C1B0 /* libtermcap.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libtermcap.tbd; path = usr/lib/libtermcap.tbd; sourceTree = SDKROOT; };
+		4460FA5E2F166C4B0036C1B0 /* libacmobileshim.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libacmobileshim.tbd; path = usr/lib/libacmobileshim.tbd; sourceTree = SDKROOT; };
+		4460FA5F2F166C4B0036C1B0 /* libCoreKE.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCoreKE.tbd; path = usr/lib/libCoreKE.tbd; sourceTree = SDKROOT; };
+		4460FA602F166C4B0036C1B0 /* AlarmKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AlarmKit.framework; path = System/Library/Frameworks/AlarmKit.framework; sourceTree = SDKROOT; };
+		4460FA612F166C4B0036C1B0 /* libVinylNonUpdater.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libVinylNonUpdater.tbd; path = usr/lib/libVinylNonUpdater.tbd; sourceTree = SDKROOT; };
+		4460FA622F166C4B0036C1B0 /* AuthenticationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AuthenticationServices.framework; path = System/Library/Frameworks/AuthenticationServices.framework; sourceTree = SDKROOT; };
+		4460FA632F166C4B0036C1B0 /* BackgroundAssets.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BackgroundAssets.framework; path = System/Library/Frameworks/BackgroundAssets.framework; sourceTree = SDKROOT; };
+		4460FA642F166C4B0036C1B0 /* libnfshared.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libnfshared.tbd; path = usr/lib/libnfshared.tbd; sourceTree = SDKROOT; };
+		4460FA652F166C4B0036C1B0 /* DeveloperToolsSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeveloperToolsSupport.framework; path = System/Library/Frameworks/DeveloperToolsSupport.framework; sourceTree = SDKROOT; };
+		4460FA662F166C4B0036C1B0 /* libBasebandManagerICE.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandManagerICE.tbd; path = usr/lib/libBasebandManagerICE.tbd; sourceTree = SDKROOT; };
+		4460FA672F166C4B0036C1B0 /* libbz2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbz2.tbd; path = usr/lib/libbz2.tbd; sourceTree = SDKROOT; };
+		4460FA682F166C4B0036C1B0 /* ClassKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ClassKit.framework; path = System/Library/Frameworks/ClassKit.framework; sourceTree = SDKROOT; };
+		4460FA692F166C4B0036C1B0 /* libSMC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSMC.tbd; path = usr/lib/libSMC.tbd; sourceTree = SDKROOT; };
+		4460FA6A2F166C4B0036C1B0 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageIO.framework; path = System/Library/Frameworks/ImageIO.framework; sourceTree = SDKROOT; };
+		4460FA6B2F166C4B0036C1B0 /* IOSurface.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOSurface.framework; path = System/Library/Frameworks/IOSurface.framework; sourceTree = SDKROOT; };
+		4460FA6C2F166C4B0036C1B0 /* libCoreEntitlements.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCoreEntitlements.tbd; path = usr/lib/libCoreEntitlements.tbd; sourceTree = SDKROOT; };
+		4460FA6D2F166C4B0036C1B0 /* ThreadNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ThreadNetwork.framework; path = System/Library/Frameworks/ThreadNetwork.framework; sourceTree = SDKROOT; };
+		4460FA6E2F166C4B0036C1B0 /* libpthread.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libpthread.tbd; path = usr/lib/libpthread.tbd; sourceTree = SDKROOT; };
+		4460FA6F2F166C4B0036C1B0 /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		4460FA702F166C4B0036C1B0 /* ManagedApp.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedApp.framework; path = System/Library/Frameworks/ManagedApp.framework; sourceTree = SDKROOT; };
+		4460FA712F166C4B0036C1B0 /* libswiftDispatch.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftDispatch.tbd; path = usr/lib/swift/libswiftDispatch.tbd; sourceTree = SDKROOT; };
+		4460FA722F166C4B0036C1B0 /* RealityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RealityKit.framework; path = System/Library/Frameworks/RealityKit.framework; sourceTree = SDKROOT; };
+		4460FA732F166C4B0036C1B0 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		4460FA742F166C4B0036C1B0 /* RealityFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RealityFoundation.framework; path = System/Library/Frameworks/RealityFoundation.framework; sourceTree = SDKROOT; };
+		4460FA752F166C4B0036C1B0 /* libAHTRestore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAHTRestore.tbd; path = usr/lib/libAHTRestore.tbd; sourceTree = SDKROOT; };
+		4460FA762F166C4B0036C1B0 /* libSystem.B_asan.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSystem.B_asan.tbd; path = usr/lib/libSystem.B_asan.tbd; sourceTree = SDKROOT; };
+		4460FA772F166C4B0036C1B0 /* libCRFSuite.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCRFSuite.tbd; path = usr/lib/libCRFSuite.tbd; sourceTree = SDKROOT; };
+		4460FA782F166C4B0036C1B0 /* libswiftSceneKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSceneKit.tbd; path = usr/lib/swift/libswiftSceneKit.tbd; sourceTree = SDKROOT; };
+		4460FA792F166C4B0036C1B0 /* PassKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PassKit.framework; path = System/Library/Frameworks/PassKit.framework; sourceTree = SDKROOT; };
+		4460FA7A2F166C4B0036C1B0 /* libpoll.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libpoll.tbd; path = usr/lib/libpoll.tbd; sourceTree = SDKROOT; };
+		4460FA7B2F166C4B0036C1B0 /* libperfcheck.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libperfcheck.tbd; path = usr/lib/libperfcheck.tbd; sourceTree = SDKROOT; };
+		4460FA7C2F166C4B0036C1B0 /* libLLVM.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libLLVM.tbd; path = usr/lib/libLLVM.tbd; sourceTree = SDKROOT; };
+		4460FA7D2F166C4B0036C1B0 /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MobileCoreServices.framework; path = System/Library/Frameworks/MobileCoreServices.framework; sourceTree = SDKROOT; };
+		4460FA7E2F166C4B0036C1B0 /* libswiftObjectiveC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftObjectiveC.tbd; path = usr/lib/swift/libswiftObjectiveC.tbd; sourceTree = SDKROOT; };
+		4460FA7F2F166C4B0036C1B0 /* libAppleSSEExt.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAppleSSEExt.tbd; path = usr/lib/libAppleSSEExt.tbd; sourceTree = SDKROOT; };
+		4460FA802F166C4B0036C1B0 /* libswiftPhotos.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftPhotos.tbd; path = usr/lib/swift/libswiftPhotos.tbd; sourceTree = SDKROOT; };
+		4460FA812F166C4B0036C1B0 /* libSpatial.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSpatial.tbd; path = usr/lib/libSpatial.tbd; sourceTree = SDKROOT; };
+		4460FA822F166C4B0036C1B0 /* libTLE.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTLE.tbd; path = usr/lib/libTLE.tbd; sourceTree = SDKROOT; };
+		4460FA832F166C4B0036C1B0 /* libnetwork.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libnetwork.tbd; path = usr/lib/libnetwork.tbd; sourceTree = SDKROOT; };
+		4460FA842F166C4B0036C1B0 /* libWAPI.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libWAPI.tbd; path = usr/lib/libWAPI.tbd; sourceTree = SDKROOT; };
+		4460FA852F166C4B0036C1B0 /* libATCommandStudioDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libATCommandStudioDynamic.tbd; path = usr/lib/libATCommandStudioDynamic.tbd; sourceTree = SDKROOT; };
+		4460FA862F166C4B0036C1B0 /* libETLDMCDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLDMCDynamic.tbd; path = usr/lib/libETLDMCDynamic.tbd; sourceTree = SDKROOT; };
+		4460FA872F166C4B0036C1B0 /* libPPMDataModel.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libPPMDataModel.tbd; path = usr/lib/libPPMDataModel.tbd; sourceTree = SDKROOT; };
+		4460FA882F166C4B0036C1B0 /* libheimdalasn1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libheimdalasn1.tbd; path = usr/lib/libheimdalasn1.tbd; sourceTree = SDKROOT; };
+		4460FA892F166C4B0036C1B0 /* libRPAC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libRPAC.tbd; path = usr/lib/libRPAC.tbd; sourceTree = SDKROOT; };
+		4460FA8A2F166C4B0036C1B0 /* libswiftSystem.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSystem.tbd; path = usr/lib/swift/libswiftSystem.tbd; sourceTree = SDKROOT; };
+		4460FA8B2F166C4B0036C1B0 /* WiFiInfrastructure.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WiFiInfrastructure.framework; path = System/Library/Frameworks/WiFiInfrastructure.framework; sourceTree = SDKROOT; };
+		4460FA8C2F166C4B0036C1B0 /* libmdns.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmdns.tbd; path = usr/lib/libmdns.tbd; sourceTree = SDKROOT; };
+		4460FA8D2F166C4B0036C1B0 /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGLES.framework; path = System/Library/Frameworks/OpenGLES.framework; sourceTree = SDKROOT; };
+		4460FA8E2F166C4B0036C1B0 /* libdl.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libdl.tbd; path = usr/lib/libdl.tbd; sourceTree = SDKROOT; };
+		4460FA8F2F166C4B0036C1B0 /* libmarisa.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmarisa.tbd; path = usr/lib/libmarisa.tbd; sourceTree = SDKROOT; };
+		4460FA902F166C4B0036C1B0 /* libMatch.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMatch.tbd; path = usr/lib/libMatch.tbd; sourceTree = SDKROOT; };
+		4460FA912F166C4B0036C1B0 /* libRoseBooter.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libRoseBooter.tbd; path = usr/lib/libRoseBooter.tbd; sourceTree = SDKROOT; };
+		4460FA922F166C4B0036C1B0 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		4460FA932F166C4B0036C1B0 /* Translation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Translation.framework; path = System/Library/Frameworks/Translation.framework; sourceTree = SDKROOT; };
+		4460FA942F166C4B0036C1B0 /* ColorSync.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ColorSync.framework; path = System/Library/Frameworks/ColorSync.framework; sourceTree = SDKROOT; };
+		4460FA952F166C4B0036C1B0 /* libswiftQuartzCore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftQuartzCore.tbd; path = usr/lib/swift/libswiftQuartzCore.tbd; sourceTree = SDKROOT; };
+		4460FA962F166C4B0036C1B0 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		4460FA972F166C4B0036C1B0 /* MediaSetup.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaSetup.framework; path = System/Library/Frameworks/MediaSetup.framework; sourceTree = SDKROOT; };
+		4460FA982F166C4B0036C1B0 /* libswift_DarwinFoundation2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_DarwinFoundation2.tbd; path = usr/lib/swift/libswift_DarwinFoundation2.tbd; sourceTree = SDKROOT; };
+		4460FA992F166C4B0036C1B0 /* libswift_DarwinFoundation3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_DarwinFoundation3.tbd; path = usr/lib/swift/libswift_DarwinFoundation3.tbd; sourceTree = SDKROOT; };
+		4460FA9A2F166C4B0036C1B0 /* libswiftPassKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftPassKit.tbd; path = usr/lib/swift/libswiftPassKit.tbd; sourceTree = SDKROOT; };
+		4460FA9B2F166C4B0036C1B0 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		4460FA9C2F166C4B0036C1B0 /* DockKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DockKit.framework; path = System/Library/Frameworks/DockKit.framework; sourceTree = SDKROOT; };
+		4460FA9D2F166C4B0036C1B0 /* FinanceKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FinanceKit.framework; path = System/Library/Frameworks/FinanceKit.framework; sourceTree = SDKROOT; };
+		4460FA9E2F166C4B0036C1B0 /* libswiftCarPlay.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCarPlay.tbd; path = usr/lib/swift/libswiftCarPlay.tbd; sourceTree = SDKROOT; };
+		4460FA9F2F166C4B0036C1B0 /* libswiftMLCompute.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftMLCompute.tbd; path = usr/lib/swift/libswiftMLCompute.tbd; sourceTree = SDKROOT; };
+		4460FAA02F166C4B0036C1B0 /* libresolv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libresolv.tbd; path = usr/lib/libresolv.tbd; sourceTree = SDKROOT; };
+		4460FAA12F166C4B0036C1B0 /* libAudioDSPCore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAudioDSPCore.tbd; path = usr/lib/libAudioDSPCore.tbd; sourceTree = SDKROOT; };
+		4460FAA22F166C4B0036C1B0 /* libswiftFileProvider.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftFileProvider.tbd; path = usr/lib/swift/libswiftFileProvider.tbd; sourceTree = SDKROOT; };
+		4460FAA32F166C4B0036C1B0 /* libxslt.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxslt.1.tbd; path = usr/lib/libxslt.1.tbd; sourceTree = SDKROOT; };
+		4460FAA42F166C4B0036C1B0 /* LockedCameraCapture.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LockedCameraCapture.framework; path = System/Library/Frameworks/LockedCameraCapture.framework; sourceTree = SDKROOT; };
+		4460FAA52F166C4B0036C1B0 /* SystemExtensions.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemExtensions.framework; path = System/Library/Frameworks/SystemExtensions.framework; sourceTree = SDKROOT; };
+		4460FAA62F166C4B0036C1B0 /* IntentsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IntentsUI.framework; path = System/Library/Frameworks/IntentsUI.framework; sourceTree = SDKROOT; };
+		4460FAA72F166C4B0036C1B0 /* CoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreServices.framework; path = System/Library/Frameworks/CoreServices.framework; sourceTree = SDKROOT; };
+		4460FAA82F166C4C0036C1B0 /* AdServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdServices.framework; path = System/Library/Frameworks/AdServices.framework; sourceTree = SDKROOT; };
+		4460FAA92F166C4C0036C1B0 /* libswiftXPC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftXPC.tbd; path = usr/lib/swift/libswiftXPC.tbd; sourceTree = SDKROOT; };
+		4460FAAA2F166C4C0036C1B0 /* libbz2.1.0.8.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbz2.1.0.8.tbd; path = usr/lib/libbz2.1.0.8.tbd; sourceTree = SDKROOT; };
+		4460FAAB2F166C4C0036C1B0 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		4460FAAC2F166C4C0036C1B0 /* libTelephonyDebugDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTelephonyDebugDynamic.tbd; path = usr/lib/libTelephonyDebugDynamic.tbd; sourceTree = SDKROOT; };
+		4460FAAD2F166C4C0036C1B0 /* libcupolicy.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcupolicy.tbd; path = usr/lib/libcupolicy.tbd; sourceTree = SDKROOT; };
+		4460FAAE2F166C4C0036C1B0 /* libfire6.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libfire6.tbd; path = usr/lib/libfire6.tbd; sourceTree = SDKROOT; };
+		4460FAAF2F166C4C0036C1B0 /* JournalingSuggestions.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JournalingSuggestions.framework; path = System/Library/Frameworks/JournalingSuggestions.framework; sourceTree = SDKROOT; };
+		4460FAB02F166C4C0036C1B0 /* CoreML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreML.framework; path = System/Library/Frameworks/CoreML.framework; sourceTree = SDKROOT; };
+		4460FAB12F166C4C0036C1B0 /* libAXSpeechManager.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAXSpeechManager.tbd; path = usr/lib/libAXSpeechManager.tbd; sourceTree = SDKROOT; };
+		4460FAB22F166C4C0036C1B0 /* CoreText.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreText.framework; path = System/Library/Frameworks/CoreText.framework; sourceTree = SDKROOT; };
+		4460FAB32F166C4C0036C1B0 /* libswiftHealthKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftHealthKit.tbd; path = usr/lib/swift/libswiftHealthKit.tbd; sourceTree = SDKROOT; };
+		4460FAB42F166C4C0036C1B0 /* libswiftAppleArchive.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftAppleArchive.tbd; path = usr/lib/swift/libswiftAppleArchive.tbd; sourceTree = SDKROOT; };
+		4460FAB52F166C4C0036C1B0 /* libAppleSSE.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAppleSSE.tbd; path = usr/lib/libAppleSSE.tbd; sourceTree = SDKROOT; };
+		4460FAB62F166C4C0036C1B0 /* libfire7.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libfire7.tbd; path = usr/lib/libfire7.tbd; sourceTree = SDKROOT; };
+		4460FAB72F166C4C0036C1B0 /* NearbyInteraction.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NearbyInteraction.framework; path = System/Library/Frameworks/NearbyInteraction.framework; sourceTree = SDKROOT; };
+		4460FAB82F166C4C0036C1B0 /* libETLDLFDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLDLFDynamic.tbd; path = usr/lib/libETLDLFDynamic.tbd; sourceTree = SDKROOT; };
+		4460FAB92F166C4C0036C1B0 /* libBasebandDiagnostics.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandDiagnostics.tbd; path = usr/lib/libBasebandDiagnostics.tbd; sourceTree = SDKROOT; };
+		4460FABA2F166C4C0036C1B0 /* libimg4.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libimg4.tbd; path = usr/lib/libimg4.tbd; sourceTree = SDKROOT; };
+		4460FABB2F166C4C0036C1B0 /* libsysmon.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsysmon.tbd; path = usr/lib/libsysmon.tbd; sourceTree = SDKROOT; };
+		4460FABC2F166C4C0036C1B0 /* libz.1.2.5.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.1.2.5.tbd; path = usr/lib/libz.1.2.5.tbd; sourceTree = SDKROOT; };
+		4460FABD2F166C4C0036C1B0 /* SharedWithYouCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SharedWithYouCore.framework; path = System/Library/Frameworks/SharedWithYouCore.framework; sourceTree = SDKROOT; };
+		4460FABE2F166C4C0036C1B0 /* TipKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = TipKit.framework; path = System/Library/Frameworks/TipKit.framework; sourceTree = SDKROOT; };
+		4460FABF2F166C4C0036C1B0 /* libcmark-gfm.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libcmark-gfm.tbd"; path = "usr/lib/libcmark-gfm.tbd"; sourceTree = SDKROOT; };
+		4460FAC02F166C4C0036C1B0 /* QuickLook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLook.framework; path = System/Library/Frameworks/QuickLook.framework; sourceTree = SDKROOT; };
+		4460FAC12F166C4C0036C1B0 /* CoreSpotlight.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreSpotlight.framework; path = System/Library/Frameworks/CoreSpotlight.framework; sourceTree = SDKROOT; };
+		4460FAC22F166C4C0036C1B0 /* SwiftData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftData.framework; path = System/Library/Frameworks/SwiftData.framework; sourceTree = SDKROOT; };
+		4460FAC32F166C4C0036C1B0 /* HomeKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HomeKit.framework; path = System/Library/Frameworks/HomeKit.framework; sourceTree = SDKROOT; };
+		4460FAC42F166C4C0036C1B0 /* libcryptex_trampoline.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcryptex_trampoline.tbd; path = usr/lib/libcryptex_trampoline.tbd; sourceTree = SDKROOT; };
+		4460FAC52F166C4C0036C1B0 /* libHDLCDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libHDLCDynamic.tbd; path = usr/lib/libHDLCDynamic.tbd; sourceTree = SDKROOT; };
+		4460FAC62F166C4C0036C1B0 /* libsandbox.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsandbox.1.tbd; path = usr/lib/libsandbox.1.tbd; sourceTree = SDKROOT; };
+		4460FAC72F166C4C0036C1B0 /* ClockKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ClockKit.framework; path = System/Library/Frameworks/ClockKit.framework; sourceTree = SDKROOT; };
+		4460FAC82F166C4C0036C1B0 /* libBasebandCommandDriversQMI.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandCommandDriversQMI.tbd; path = usr/lib/libBasebandCommandDriversQMI.tbd; sourceTree = SDKROOT; };
+		4460FAC92F166C4C0036C1B0 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
+		4460FACA2F166C4C0036C1B0 /* libswiftDarwin.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftDarwin.tbd; path = usr/lib/swift/libswiftDarwin.tbd; sourceTree = SDKROOT; };
+		4460FACB2F166C4C0036C1B0 /* libMobileGestaltExtensions.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMobileGestaltExtensions.tbd; path = usr/lib/libMobileGestaltExtensions.tbd; sourceTree = SDKROOT; };
+		4460FACC2F166C4C0036C1B0 /* libsystemstats.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsystemstats.tbd; path = usr/lib/libsystemstats.tbd; sourceTree = SDKROOT; };
+		4460FACD2F166C4C0036C1B0 /* libTelephonyIOKitDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTelephonyIOKitDynamic.tbd; path = usr/lib/libTelephonyIOKitDynamic.tbd; sourceTree = SDKROOT; };
+		4460FACE2F166C4C0036C1B0 /* BrowserKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BrowserKit.framework; path = System/Library/Frameworks/BrowserKit.framework; sourceTree = SDKROOT; };
+		4460FACF2F166C4C0036C1B0 /* CoreHaptics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreHaptics.framework; path = System/Library/Frameworks/CoreHaptics.framework; sourceTree = SDKROOT; };
+		4460FAD02F166C4C0036C1B0 /* libswiftModelIO.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftModelIO.tbd; path = usr/lib/swift/libswiftModelIO.tbd; sourceTree = SDKROOT; };
+		4460FAD12F166C4C0036C1B0 /* SensorKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SensorKit.framework; path = System/Library/Frameworks/SensorKit.framework; sourceTree = SDKROOT; };
+		4460FAD22F166C4C0036C1B0 /* libswiftHomeKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftHomeKit.tbd; path = usr/lib/swift/libswiftHomeKit.tbd; sourceTree = SDKROOT; };
+		4460FAD32F166C4C0036C1B0 /* libswiftSwiftOnoneSupport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSwiftOnoneSupport.tbd; path = usr/lib/swift/libswiftSwiftOnoneSupport.tbd; sourceTree = SDKROOT; };
+		4460FAD42F166C4C0036C1B0 /* libgmalloc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libgmalloc.tbd; path = usr/lib/libgmalloc.tbd; sourceTree = SDKROOT; };
+		4460FAD52F166C4C0036C1B0 /* libChineseTokenizer.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libChineseTokenizer.tbd; path = usr/lib/libChineseTokenizer.tbd; sourceTree = SDKROOT; };
+		4460FAD62F166C4C0036C1B0 /* BrowserEngineCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BrowserEngineCore.framework; path = System/Library/Frameworks/BrowserEngineCore.framework; sourceTree = SDKROOT; };
+		4460FAD72F166C4C0036C1B0 /* libmecab.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmecab.tbd; path = usr/lib/libmecab.tbd; sourceTree = SDKROOT; };
+		4460FAD82F166C4C0036C1B0 /* libswiftMediaPlayer.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftMediaPlayer.tbd; path = usr/lib/swift/libswiftMediaPlayer.tbd; sourceTree = SDKROOT; };
+		4460FAD92F166C4C0036C1B0 /* FoundationModels.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FoundationModels.framework; path = System/Library/Frameworks/FoundationModels.framework; sourceTree = SDKROOT; };
+		4460FADA2F166C4C0036C1B0 /* ProximityReader.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ProximityReader.framework; path = System/Library/Frameworks/ProximityReader.framework; sourceTree = SDKROOT; };
+		4460FADB2F166C4C0036C1B0 /* libipsec.A.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libipsec.A.tbd; path = usr/lib/libipsec.A.tbd; sourceTree = SDKROOT; };
+		4460FADC2F166C4C0036C1B0 /* libswiftIdentityLookup.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftIdentityLookup.tbd; path = usr/lib/swift/libswiftIdentityLookup.tbd; sourceTree = SDKROOT; };
+		4460FADD2F166C4C0036C1B0 /* libc++.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.1.tbd"; path = "usr/lib/libc++.1.tbd"; sourceTree = SDKROOT; };
+		4460FADE2F166C4C0036C1B0 /* ContactProvider.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ContactProvider.framework; path = System/Library/Frameworks/ContactProvider.framework; sourceTree = SDKROOT; };
+		4460FADF2F166C4C0036C1B0 /* libswift_time.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_time.tbd; path = usr/lib/swift/libswift_time.tbd; sourceTree = SDKROOT; };
+		4460FAE02F166C4C0036C1B0 /* libhwtrace.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libhwtrace.tbd; path = usr/lib/libhwtrace.tbd; sourceTree = SDKROOT; };
+		4460FAE12F166C4C0036C1B0 /* libtailspin.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libtailspin.tbd; path = usr/lib/libtailspin.tbd; sourceTree = SDKROOT; };
+		4460FAE22F166C4C0036C1B0 /* libAWDSupport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAWDSupport.tbd; path = usr/lib/libAWDSupport.tbd; sourceTree = SDKROOT; };
+		4460FAE32F166C4C0036C1B0 /* libETLDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLDynamic.tbd; path = usr/lib/libETLDynamic.tbd; sourceTree = SDKROOT; };
+		4460FAE42F166C4C0036C1B0 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		4460FAE52F166C4C0036C1B0 /* VisionKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VisionKit.framework; path = System/Library/Frameworks/VisionKit.framework; sourceTree = SDKROOT; };
+		4460FAE62F166C4C0036C1B0 /* libUSBCfwflasher.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libUSBCfwflasher.tbd; path = usr/lib/libUSBCfwflasher.tbd; sourceTree = SDKROOT; };
+		4460FAE72F166C4C0036C1B0 /* libBasebandCommandDrivers.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandCommandDrivers.tbd; path = usr/lib/libBasebandCommandDrivers.tbd; sourceTree = SDKROOT; };
+		4460FAE82F166C4C0036C1B0 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
+		4460FAE92F166C4C0036C1B0 /* libswift_errno.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_errno.tbd; path = usr/lib/swift/libswift_errno.tbd; sourceTree = SDKROOT; };
+		4460FAEA2F166C4C0036C1B0 /* libswiftCoreML.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreML.tbd; path = usr/lib/swift/libswiftCoreML.tbd; sourceTree = SDKROOT; };
+		4460FAEB2F166C4C0036C1B0 /* NotificationCenter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NotificationCenter.framework; path = System/Library/Frameworks/NotificationCenter.framework; sourceTree = SDKROOT; };
+		4460FAEC2F166C4C0036C1B0 /* libswiftIntents.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftIntents.tbd; path = usr/lib/swift/libswiftIntents.tbd; sourceTree = SDKROOT; };
+		4460FAED2F166C4C0036C1B0 /* libMobileGestalt.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMobileGestalt.tbd; path = usr/lib/libMobileGestalt.tbd; sourceTree = SDKROOT; };
+		4460FAEE2F166C4C0036C1B0 /* libswiftSynchronization.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSynchronization.tbd; path = usr/lib/swift/libswiftSynchronization.tbd; sourceTree = SDKROOT; };
+		4460FAEF2F166C4C0036C1B0 /* libTelephonyCapabilities.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTelephonyCapabilities.tbd; path = usr/lib/libTelephonyCapabilities.tbd; sourceTree = SDKROOT; };
+		4460FAF02F166C4C0036C1B0 /* CallKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CallKit.framework; path = System/Library/Frameworks/CallKit.framework; sourceTree = SDKROOT; };
+		4460FAF12F166C4C0036C1B0 /* libcmph.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcmph.tbd; path = usr/lib/libcmph.tbd; sourceTree = SDKROOT; };
+		4460FAF22F166C4D0036C1B0 /* CloudKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CloudKit.framework; path = System/Library/Frameworks/CloudKit.framework; sourceTree = SDKROOT; };
+		4460FAF32F166C4D0036C1B0 /* libRosetta.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libRosetta.tbd; path = usr/lib/libRosetta.tbd; sourceTree = SDKROOT; };
+		4460FAF42F166C4D0036C1B0 /* libedit.3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libedit.3.tbd; path = usr/lib/libedit.3.tbd; sourceTree = SDKROOT; };
+		4460FAF52F166C4D0036C1B0 /* libswiftGameplayKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftGameplayKit.tbd; path = usr/lib/swift/libswiftGameplayKit.tbd; sourceTree = SDKROOT; };
+		4460FAF62F166C4D0036C1B0 /* libdbm.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libdbm.tbd; path = usr/lib/libdbm.tbd; sourceTree = SDKROOT; };
+		4460FAF72F166C4D0036C1B0 /* libCGPDFService.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libCGPDFService.a; path = usr/lib/libCGPDFService.a; sourceTree = SDKROOT; };
+		4460FAF82F166C4D0036C1B0 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
+		4460FAF92F166C4D0036C1B0 /* TabularData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = TabularData.framework; path = System/Library/Frameworks/TabularData.framework; sourceTree = SDKROOT; };
+		4460FAFA2F166C4D0036C1B0 /* libBasebandCommandDriversMIPC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandCommandDriversMIPC.tbd; path = usr/lib/libBasebandCommandDriversMIPC.tbd; sourceTree = SDKROOT; };
+		4460FAFB2F166C4D0036C1B0 /* libAWDProtobufLocation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAWDProtobufLocation.tbd; path = usr/lib/libAWDProtobufLocation.tbd; sourceTree = SDKROOT; };
+		4460FAFC2F166C4D0036C1B0 /* libswiftRemoteMirror.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftRemoteMirror.tbd; path = usr/lib/swift/libswiftRemoteMirror.tbd; sourceTree = SDKROOT; };
+		4460FAFD2F166C4D0036C1B0 /* libswiftsys_time.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftsys_time.tbd; path = usr/lib/swift/libswiftsys_time.tbd; sourceTree = SDKROOT; };
+		4460FAFE2F166C4D0036C1B0 /* libz.1.2.8.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.1.2.8.tbd; path = usr/lib/libz.1.2.8.tbd; sourceTree = SDKROOT; };
+		4460FAFF2F166C4D0036C1B0 /* RoomPlan.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RoomPlan.framework; path = System/Library/Frameworks/RoomPlan.framework; sourceTree = SDKROOT; };
+		4460FB002F166C4D0036C1B0 /* libMemoryResourceException.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMemoryResourceException.tbd; path = usr/lib/libMemoryResourceException.tbd; sourceTree = SDKROOT; };
+		4460FB012F166C4D0036C1B0 /* libiconv.2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libiconv.2.tbd; path = usr/lib/libiconv.2.tbd; sourceTree = SDKROOT; };
+		4460FB022F166C4D0036C1B0 /* libxpc_datastores.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxpc_datastores.tbd; path = usr/lib/libxpc_datastores.tbd; sourceTree = SDKROOT; };
+		4460FB032F166C4D0036C1B0 /* libdscsym.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libdscsym.tbd; path = usr/lib/libdscsym.tbd; sourceTree = SDKROOT; };
+		4460FB042F166C4D0036C1B0 /* WorkoutKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WorkoutKit.framework; path = System/Library/Frameworks/WorkoutKit.framework; sourceTree = SDKROOT; };
+		4460FB052F166C4D0036C1B0 /* libswiftDemangle.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftDemangle.tbd; path = usr/lib/swift/libswiftDemangle.tbd; sourceTree = SDKROOT; };
+		4460FB062F166C4D0036C1B0 /* libarchive.2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libarchive.2.tbd; path = usr/lib/libarchive.2.tbd; sourceTree = SDKROOT; };
+		4460FB072F166C4D0036C1B0 /* libpanel.5.4.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libpanel.5.4.tbd; path = usr/lib/libpanel.5.4.tbd; sourceTree = SDKROOT; };
+		4460FB082F166C4D0036C1B0 /* libswiftCoreMIDI.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreMIDI.tbd; path = usr/lib/swift/libswiftCoreMIDI.tbd; sourceTree = SDKROOT; };
+		4460FB092F166C4D0036C1B0 /* libprotobuf-lite.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libprotobuf-lite.tbd"; path = "usr/lib/libprotobuf-lite.tbd"; sourceTree = SDKROOT; };
+		4460FB0A2F166C4D0036C1B0 /* iAd.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = iAd.framework; path = System/Library/Frameworks/iAd.framework; sourceTree = SDKROOT; };
+		4460FB0B2F166C4D0036C1B0 /* libusrtcp.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libusrtcp.tbd; path = usr/lib/libusrtcp.tbd; sourceTree = SDKROOT; };
+		4460FB0C2F166C4D0036C1B0 /* libcurses.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcurses.tbd; path = usr/lib/libcurses.tbd; sourceTree = SDKROOT; };
+		4460FB0D2F166C4D0036C1B0 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		4460FB0E2F166C4D0036C1B0 /* libswiftCoreNFC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreNFC.tbd; path = usr/lib/swift/libswiftCoreNFC.tbd; sourceTree = SDKROOT; };
+		4460FB0F2F166C4D0036C1B0 /* Symbols.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Symbols.framework; path = System/Library/Frameworks/Symbols.framework; sourceTree = SDKROOT; };
+		4460FB102F166C4D0036C1B0 /* libc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libc.tbd; path = usr/lib/libc.tbd; sourceTree = SDKROOT; };
+		4460FB112F166C4D0036C1B0 /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "usr/lib/libc++.tbd"; sourceTree = SDKROOT; };
+		4460FB122F166C4D0036C1B0 /* BusinessChat.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BusinessChat.framework; path = System/Library/Frameworks/BusinessChat.framework; sourceTree = SDKROOT; };
+		4460FB132F166C4D0036C1B0 /* libpanel.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libpanel.tbd; path = usr/lib/libpanel.tbd; sourceTree = SDKROOT; };
+		4460FB142F166C4D0036C1B0 /* AccessoryTransportExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AccessoryTransportExtension.framework; path = System/Library/Frameworks/AccessoryTransportExtension.framework; sourceTree = SDKROOT; };
+		4460FB152F166C4D0036C1B0 /* Cinematic.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cinematic.framework; path = System/Library/Frameworks/Cinematic.framework; sourceTree = SDKROOT; };
+		4460FB162F166C4D0036C1B0 /* MediaToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaToolbox.framework; path = System/Library/Frameworks/MediaToolbox.framework; sourceTree = SDKROOT; };
+		4460FB172F166C4D0036C1B0 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		4460FB182F166C4D0036C1B0 /* Combine.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Combine.framework; path = System/Library/Frameworks/Combine.framework; sourceTree = SDKROOT; };
+		4460FB192F166C4D0036C1B0 /* libswiftCoreFoundation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreFoundation.tbd; path = usr/lib/swift/libswiftCoreFoundation.tbd; sourceTree = SDKROOT; };
+		4460FB1A2F166C4D0036C1B0 /* AdAttributionKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdAttributionKit.framework; path = System/Library/Frameworks/AdAttributionKit.framework; sourceTree = SDKROOT; };
+		4460FB1B2F166C4D0036C1B0 /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		4460FB1C2F166C4D0036C1B0 /* libswift_math.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_math.tbd; path = usr/lib/swift/libswift_math.tbd; sourceTree = SDKROOT; };
+		4460FB1D2F166C4D0036C1B0 /* libquic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libquic.tbd; path = usr/lib/libquic.tbd; sourceTree = SDKROOT; };
+		4460FB1E2F166C4D0036C1B0 /* libc++abi.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++abi.tbd"; path = "usr/lib/libc++abi.tbd"; sourceTree = SDKROOT; };
+		4460FB1F2F166C4D0036C1B0 /* libswiftCore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCore.tbd; path = usr/lib/swift/libswiftCore.tbd; sourceTree = SDKROOT; };
+		4460FB202F166C4D0036C1B0 /* AdSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdSupport.framework; path = System/Library/Frameworks/AdSupport.framework; sourceTree = SDKROOT; };
+		4460FB212F166C4D0036C1B0 /* libz.1.2.12.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.1.2.12.tbd; path = usr/lib/libz.1.2.12.tbd; sourceTree = SDKROOT; };
+		4460FB222F166C4D0036C1B0 /* MetalPerformanceShadersGraph.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalPerformanceShadersGraph.framework; path = System/Library/Frameworks/MetalPerformanceShadersGraph.framework; sourceTree = SDKROOT; };
+		4460FB232F166C4D0036C1B0 /* libresolv.9.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libresolv.9.tbd; path = usr/lib/libresolv.9.tbd; sourceTree = SDKROOT; };
+		4460FB242F166C4D0036C1B0 /* libdpfu.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libdpfu.tbd; path = usr/lib/libdpfu.tbd; sourceTree = SDKROOT; };
+		4460FB252F166C4D0036C1B0 /* libThaiTokenizer.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libThaiTokenizer.tbd; path = usr/lib/libThaiTokenizer.tbd; sourceTree = SDKROOT; };
+		4460FB262F166C4D0036C1B0 /* CreateML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CreateML.framework; path = System/Library/Frameworks/CreateML.framework; sourceTree = SDKROOT; };
+		4460FB272F166C4D0036C1B0 /* libswiftNaturalLanguage.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftNaturalLanguage.tbd; path = usr/lib/swift/libswiftNaturalLanguage.tbd; sourceTree = SDKROOT; };
+		4460FB282F166C4D0036C1B0 /* MetalPerformanceShaders.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalPerformanceShaders.framework; path = System/Library/Frameworks/MetalPerformanceShaders.framework; sourceTree = SDKROOT; };
+		4460FB292F166C4D0036C1B0 /* SecureElementCredential.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SecureElementCredential.framework; path = System/Library/Frameworks/SecureElementCredential.framework; sourceTree = SDKROOT; };
+		4460FB2A2F166C4D0036C1B0 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		4460FB2B2F166C4D0036C1B0 /* VideoSubscriberAccount.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoSubscriberAccount.framework; path = System/Library/Frameworks/VideoSubscriberAccount.framework; sourceTree = SDKROOT; };
+		4460FB2C2F166C4D0036C1B0 /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
+		4460FB2D2F166C4D0036C1B0 /* AutomaticAssessmentConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AutomaticAssessmentConfiguration.framework; path = System/Library/Frameworks/AutomaticAssessmentConfiguration.framework; sourceTree = SDKROOT; };
+		4460FB2E2F166C4D0036C1B0 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		4460FB2F2F166C4D0036C1B0 /* libswiftAccelerate.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftAccelerate.tbd; path = usr/lib/swift/libswiftAccelerate.tbd; sourceTree = SDKROOT; };
+		4460FB302F166C4D0036C1B0 /* libgermantok.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libgermantok.tbd; path = usr/lib/libgermantok.tbd; sourceTree = SDKROOT; };
+		4460FB312F166C4D0036C1B0 /* InterfaceBuilderKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = InterfaceBuilderKit.framework; path = Library/Frameworks/InterfaceBuilderKit.framework; sourceTree = DEVELOPER_DIR; };
+		4460FB322F166C4D0036C1B0 /* DataDetection.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DataDetection.framework; path = System/Library/Frameworks/DataDetection.framework; sourceTree = SDKROOT; };
+		4460FB332F166C4D0036C1B0 /* libAppleHIDSWDFlash.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAppleHIDSWDFlash.tbd; path = usr/lib/libAppleHIDSWDFlash.tbd; sourceTree = SDKROOT; };
+		4460FB342F166C4E0036C1B0 /* libTelephonyUSBDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTelephonyUSBDynamic.tbd; path = usr/lib/libTelephonyUSBDynamic.tbd; sourceTree = SDKROOT; };
+		4460FB352F166C4E0036C1B0 /* librpcsvc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = librpcsvc.tbd; path = usr/lib/librpcsvc.tbd; sourceTree = SDKROOT; };
+		4460FB362F166C4E0036C1B0 /* LocalAuthentication.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LocalAuthentication.framework; path = System/Library/Frameworks/LocalAuthentication.framework; sourceTree = SDKROOT; };
+		4460FB372F166C4E0036C1B0 /* ExposureNotification.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ExposureNotification.framework; path = System/Library/Frameworks/ExposureNotification.framework; sourceTree = SDKROOT; };
+		4460FB382F166C4E0036C1B0 /* libETLDIAGLoggingDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLDIAGLoggingDynamic.tbd; path = usr/lib/libETLDIAGLoggingDynamic.tbd; sourceTree = SDKROOT; };
+		4460FB392F166C4E0036C1B0 /* libcoreroutine.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcoreroutine.tbd; path = usr/lib/libcoreroutine.tbd; sourceTree = SDKROOT; };
+		4460FB3A2F166C4E0036C1B0 /* MetalPerformancePrimitives.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalPerformancePrimitives.framework; path = System/Library/Frameworks/MetalPerformancePrimitives.framework; sourceTree = SDKROOT; };
+		4460FB3B2F166C4E0036C1B0 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = Platforms/iPhoneOS.platform/Developer/Library/Frameworks/XCTest.framework; sourceTree = DEVELOPER_DIR; };
+		4460FB3C2F166C4E0036C1B0 /* libswiftVision.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftVision.tbd; path = usr/lib/swift/libswiftVision.tbd; sourceTree = SDKROOT; };
+		4460FB3D2F166C4E0036C1B0 /* libxml2.2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxml2.2.tbd; path = usr/lib/libxml2.2.tbd; sourceTree = SDKROOT; };
+		4460FB3E2F166C4E0036C1B0 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		4460FB3F2F166C4E0036C1B0 /* libETLDLOADDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLDLOADDynamic.tbd; path = usr/lib/libETLDLOADDynamic.tbd; sourceTree = SDKROOT; };
+		4460FB402F166C4E0036C1B0 /* ActivityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ActivityKit.framework; path = System/Library/Frameworks/ActivityKit.framework; sourceTree = SDKROOT; };
+		4460FB412F166C4E0036C1B0 /* ContactsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ContactsUI.framework; path = System/Library/Frameworks/ContactsUI.framework; sourceTree = SDKROOT; };
+		4460FB422F166C4E0036C1B0 /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
+		4460FB432F166C4E0036C1B0 /* libswiftCoreLocation.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreLocation.tbd; path = usr/lib/swift/libswiftCoreLocation.tbd; sourceTree = SDKROOT; };
+		4460FB442F166C4E0036C1B0 /* libswiftQuickLook.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftQuickLook.tbd; path = usr/lib/swift/libswiftQuickLook.tbd; sourceTree = SDKROOT; };
+		4460FB452F166C4E0036C1B0 /* libswiftContacts.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftContacts.tbd; path = usr/lib/swift/libswiftContacts.tbd; sourceTree = SDKROOT; };
+		4460FB462F166C4E0036C1B0 /* DeviceCheck.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceCheck.framework; path = System/Library/Frameworks/DeviceCheck.framework; sourceTree = SDKROOT; };
+		4460FB472F166C4E0036C1B0 /* AutomatedDeviceEnrollment.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AutomatedDeviceEnrollment.framework; path = System/Library/Frameworks/AutomatedDeviceEnrollment.framework; sourceTree = SDKROOT; };
+		4460FB482F166C4E0036C1B0 /* libswiftCoreMedia.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreMedia.tbd; path = usr/lib/swift/libswiftCoreMedia.tbd; sourceTree = SDKROOT; };
+		4460FB492F166C4E0036C1B0 /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+		4460FB4A2F166C4E0036C1B0 /* QuickLookThumbnailing.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLookThumbnailing.framework; path = System/Library/Frameworks/QuickLookThumbnailing.framework; sourceTree = SDKROOT; };
+		4460FB4B2F166C4E0036C1B0 /* FinanceKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FinanceKitUI.framework; path = System/Library/Frameworks/FinanceKitUI.framework; sourceTree = SDKROOT; };
+		4460FB4C2F166C4E0036C1B0 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		4460FB4D2F166C4E0036C1B0 /* liblzma.5.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = liblzma.5.tbd; path = usr/lib/liblzma.5.tbd; sourceTree = SDKROOT; };
+		4460FB4E2F166C4E0036C1B0 /* libBasebandManager.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBasebandManager.tbd; path = usr/lib/libBasebandManager.tbd; sourceTree = SDKROOT; };
+		4460FB4F2F166C4E0036C1B0 /* libSESShared.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSESShared.tbd; path = usr/lib/libSESShared.tbd; sourceTree = SDKROOT; };
+		4460FB502F166C4E0036C1B0 /* libobjc-trampolines.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libobjc-trampolines.tbd"; path = "usr/lib/libobjc-trampolines.tbd"; sourceTree = SDKROOT; };
+		4460FB512F166C4E0036C1B0 /* libTelephonyUtilDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTelephonyUtilDynamic.tbd; path = usr/lib/libTelephonyUtilDynamic.tbd; sourceTree = SDKROOT; };
+		4460FB522F166C4E0036C1B0 /* libWISSupport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libWISSupport.tbd; path = usr/lib/libWISSupport.tbd; sourceTree = SDKROOT; };
+		4460FB532F166C4E0036C1B0 /* LocalAuthenticationEmbeddedUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LocalAuthenticationEmbeddedUI.framework; path = System/Library/Frameworks/LocalAuthenticationEmbeddedUI.framework; sourceTree = SDKROOT; };
+		4460FB542F166C4E0036C1B0 /* ShazamKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ShazamKit.framework; path = System/Library/Frameworks/ShazamKit.framework; sourceTree = SDKROOT; };
+		4460FB552F166C4E0036C1B0 /* libBBUpdaterDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBBUpdaterDynamic.tbd; path = usr/lib/libBBUpdaterDynamic.tbd; sourceTree = SDKROOT; };
+		4460FB562F166C4E0036C1B0 /* EnergyKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EnergyKit.framework; path = System/Library/Frameworks/EnergyKit.framework; sourceTree = SDKROOT; };
+		4460FB572F166C4E0036C1B0 /* libKTLDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libKTLDynamic.tbd; path = usr/lib/libKTLDynamic.tbd; sourceTree = SDKROOT; };
+		4460FB582F166C4E0036C1B0 /* libswiftRegexBuilder.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftRegexBuilder.tbd; path = usr/lib/swift/libswiftRegexBuilder.tbd; sourceTree = SDKROOT; };
+		4460FB592F166C4E0036C1B0 /* libAppPatch.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAppPatch.tbd; path = usr/lib/libAppPatch.tbd; sourceTree = SDKROOT; };
+		4460FB5A2F166C4E0036C1B0 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		4460FB5B2F166C4E0036C1B0 /* FileProviderUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FileProviderUI.framework; path = System/Library/Frameworks/FileProviderUI.framework; sourceTree = SDKROOT; };
+		4460FB5C2F166C4E0036C1B0 /* libreadline.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libreadline.tbd; path = usr/lib/libreadline.tbd; sourceTree = SDKROOT; };
+		4460FB5D2F166C4E0036C1B0 /* libAudioStatistics.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAudioStatistics.tbd; path = usr/lib/libAudioStatistics.tbd; sourceTree = SDKROOT; };
+		4460FB5E2F166C4E0036C1B0 /* libswiftDataDetection.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftDataDetection.tbd; path = usr/lib/swift/libswiftDataDetection.tbd; sourceTree = SDKROOT; };
+		4460FB5F2F166C4E0036C1B0 /* BrowserEngineKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BrowserEngineKit.framework; path = System/Library/Frameworks/BrowserEngineKit.framework; sourceTree = SDKROOT; };
+		4460FB602F166C4E0036C1B0 /* TelephonyMessagingKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = TelephonyMessagingKit.framework; path = System/Library/Frameworks/TelephonyMessagingKit.framework; sourceTree = SDKROOT; };
+		4460FB612F166C4E0036C1B0 /* GameSave.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameSave.framework; path = System/Library/Frameworks/GameSave.framework; sourceTree = SDKROOT; };
+		4460FB622F166C4E0036C1B0 /* libswiftARKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftARKit.tbd; path = usr/lib/swift/libswiftARKit.tbd; sourceTree = SDKROOT; };
+		4460FB632F166C4E0036C1B0 /* libamsupport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libamsupport.tbd; path = usr/lib/libamsupport.tbd; sourceTree = SDKROOT; };
+		4460FB642F166C4E0036C1B0 /* CoreNFC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreNFC.framework; path = System/Library/Frameworks/CoreNFC.framework; sourceTree = SDKROOT; };
+		4460FB652F166C4E0036C1B0 /* libmecabra.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmecabra.tbd; path = usr/lib/libmecabra.tbd; sourceTree = SDKROOT; };
+		4460FB662F166C4E0036C1B0 /* libswiftDistributed.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftDistributed.tbd; path = usr/lib/swift/libswiftDistributed.tbd; sourceTree = SDKROOT; };
+		4460FB672F166C4E0036C1B0 /* libswift_RegexParser.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_RegexParser.tbd; path = usr/lib/swift/libswift_RegexParser.tbd; sourceTree = SDKROOT; };
+		4460FB682F166C4E0036C1B0 /* GameplayKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameplayKit.framework; path = System/Library/Frameworks/GameplayKit.framework; sourceTree = SDKROOT; };
+		4460FB692F166C4E0036C1B0 /* libncurses.5.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libncurses.5.tbd; path = usr/lib/libncurses.5.tbd; sourceTree = SDKROOT; };
+		4460FB6A2F166C4E0036C1B0 /* CoreImage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreImage.framework; path = System/Library/Frameworks/CoreImage.framework; sourceTree = SDKROOT; };
+		4460FB6B2F166C4E0036C1B0 /* libIOABP.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libIOABP.tbd; path = usr/lib/libIOABP.tbd; sourceTree = SDKROOT; };
+		4460FB6C2F166C4E0036C1B0 /* libswiftCoreGraphics.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreGraphics.tbd; path = usr/lib/swift/libswiftCoreGraphics.tbd; sourceTree = SDKROOT; };
+		4460FB6D2F166C4E0036C1B0 /* libz.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.1.tbd; path = usr/lib/libz.1.tbd; sourceTree = SDKROOT; };
+		4460FB6E2F166C4E0036C1B0 /* LightweightCodeRequirements.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LightweightCodeRequirements.framework; path = System/Library/Frameworks/LightweightCodeRequirements.framework; sourceTree = SDKROOT; };
+		4460FB6F2F166C4E0036C1B0 /* libIOReport.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libIOReport.tbd; path = usr/lib/libIOReport.tbd; sourceTree = SDKROOT; };
+		4460FB702F166C4F0036C1B0 /* libprotobuf.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libprotobuf.tbd; path = usr/lib/libprotobuf.tbd; sourceTree = SDKROOT; };
+		4460FB712F166C4F0036C1B0 /* libswiftSoundAnalysis.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSoundAnalysis.tbd; path = usr/lib/swift/libswiftSoundAnalysis.tbd; sourceTree = SDKROOT; };
+		4460FB722F166C4F0036C1B0 /* MarketplaceKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MarketplaceKit.framework; path = System/Library/Frameworks/MarketplaceKit.framework; sourceTree = SDKROOT; };
+		4460FB732F166C4F0036C1B0 /* libswiftOSLog.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftOSLog.tbd; path = usr/lib/swift/libswiftOSLog.tbd; sourceTree = SDKROOT; };
+		4460FB742F166C4F0036C1B0 /* MLCompute.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MLCompute.framework; path = System/Library/Frameworks/MLCompute.framework; sourceTree = SDKROOT; };
+		4460FB752F166C4F0036C1B0 /* libAONConnection.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAONConnection.tbd; path = usr/lib/libAONConnection.tbd; sourceTree = SDKROOT; };
+		4460FB762F166C4F0036C1B0 /* libtidy.A.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libtidy.A.tbd; path = usr/lib/libtidy.A.tbd; sourceTree = SDKROOT; };
+		4460FB772F166C4F0036C1B0 /* libswiftShazamKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftShazamKit.tbd; path = usr/lib/swift/libswiftShazamKit.tbd; sourceTree = SDKROOT; };
+		4460FB782F166C4F0036C1B0 /* libform.5.4.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libform.5.4.tbd; path = usr/lib/libform.5.4.tbd; sourceTree = SDKROOT; };
+		4460FB792F166C4F0036C1B0 /* libCoreFP.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCoreFP.tbd; path = usr/lib/libCoreFP.tbd; sourceTree = SDKROOT; };
+		4460FB7A2F166C4F0036C1B0 /* DeviceDiscoveryUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceDiscoveryUI.framework; path = System/Library/Frameworks/DeviceDiscoveryUI.framework; sourceTree = SDKROOT; };
+		4460FB7B2F166C4F0036C1B0 /* libMTLHud.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMTLHud.tbd; path = usr/lib/libMTLHud.tbd; sourceTree = SDKROOT; };
+		4460FB7C2F166C4F0036C1B0 /* libswiftPhotosUI.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftPhotosUI.tbd; path = usr/lib/swift/libswiftPhotosUI.tbd; sourceTree = SDKROOT; };
+		4460FB7D2F166C4F0036C1B0 /* libAppletTranslationLibrary.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAppletTranslationLibrary.tbd; path = usr/lib/libAppletTranslationLibrary.tbd; sourceTree = SDKROOT; };
+		4460FB7E2F166C4F0036C1B0 /* libheimdal-asn1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libheimdal-asn1.tbd"; path = "usr/lib/libheimdal-asn1.tbd"; sourceTree = SDKROOT; };
+		4460FB7F2F166C4F0036C1B0 /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		4460FB802F166C4F0036C1B0 /* libexpat.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libexpat.tbd; path = usr/lib/libexpat.tbd; sourceTree = SDKROOT; };
+		4460FB812F166C4F0036C1B0 /* libcompression.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcompression.tbd; path = usr/lib/libcompression.tbd; sourceTree = SDKROOT; };
+		4460FB822F166C4F0036C1B0 /* FileProvider.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FileProvider.framework; path = System/Library/Frameworks/FileProvider.framework; sourceTree = SDKROOT; };
+		4460FB832F166C4F0036C1B0 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		4460FB842F166C4F0036C1B0 /* AppTrackingTransparency.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppTrackingTransparency.framework; path = System/Library/Frameworks/AppTrackingTransparency.framework; sourceTree = SDKROOT; };
+		4460FB852F166C4F0036C1B0 /* Assignables.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Assignables.framework; path = System/Library/Frameworks/Assignables.framework; sourceTree = SDKROOT; };
+		4460FB862F166C4F0036C1B0 /* libswift_StringProcessing.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_StringProcessing.tbd; path = usr/lib/swift/libswift_StringProcessing.tbd; sourceTree = SDKROOT; };
+		4460FB872F166C4F0036C1B0 /* libWirelessAudioIPC.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libWirelessAudioIPC.tbd; path = usr/lib/libWirelessAudioIPC.tbd; sourceTree = SDKROOT; };
+		4460FB882F166C4F0036C1B0 /* libobjc.A.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libobjc.A.tbd; path = usr/lib/libobjc.A.tbd; sourceTree = SDKROOT; };
+		4460FB892F166C4F0036C1B0 /* libswift_Concurrency.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_Concurrency.tbd; path = usr/lib/swift/libswift_Concurrency.tbd; sourceTree = SDKROOT; };
+		4460FB8A2F166C4F0036C1B0 /* SoundAnalysis.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SoundAnalysis.framework; path = System/Library/Frameworks/SoundAnalysis.framework; sourceTree = SDKROOT; };
+		4460FB8B2F166C4F0036C1B0 /* libswiftCloudKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCloudKit.tbd; path = usr/lib/swift/libswiftCloudKit.tbd; sourceTree = SDKROOT; };
+		4460FB8C2F166C4F0036C1B0 /* libnfstorage.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libnfstorage.tbd; path = usr/lib/libnfstorage.tbd; sourceTree = SDKROOT; };
+		4460FB8D2F166C4F0036C1B0 /* libETLEFSDumpDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libETLEFSDumpDynamic.tbd; path = usr/lib/libETLEFSDumpDynamic.tbd; sourceTree = SDKROOT; };
+		4460FB8E2F166C4F0036C1B0 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		4460FB8F2F166C4F0036C1B0 /* libpartition2_dynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libpartition2_dynamic.tbd; path = usr/lib/libpartition2_dynamic.tbd; sourceTree = SDKROOT; };
+		4460FB902F166C4F0036C1B0 /* libffi.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libffi.tbd; path = Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/usr/lib/libffi.tbd; sourceTree = DEVELOPER_DIR; };
+		4460FB912F166C4F0036C1B0 /* HealthKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKitUI.framework; path = System/Library/Frameworks/HealthKitUI.framework; sourceTree = SDKROOT; };
+		4460FB922F166C4F0036C1B0 /* SafetyKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafetyKit.framework; path = System/Library/Frameworks/SafetyKit.framework; sourceTree = SDKROOT; };
+		4460FB932F166C4F0036C1B0 /* libMatch.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMatch.1.tbd; path = usr/lib/libMatch.1.tbd; sourceTree = SDKROOT; };
+		4460FB942F166C4F0036C1B0 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		4460FB952F166C4F0036C1B0 /* libprequelite.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libprequelite.tbd; path = usr/lib/libprequelite.tbd; sourceTree = SDKROOT; };
+		4460FB962F166C4F0036C1B0 /* libicucore.A.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libicucore.A.tbd; path = usr/lib/libicucore.A.tbd; sourceTree = SDKROOT; };
+		4460FB972F166C4F0036C1B0 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		4460FB982F166C4F0036C1B0 /* ExtensionKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ExtensionKit.framework; path = System/Library/Frameworks/ExtensionKit.framework; sourceTree = SDKROOT; };
+		4460FB992F166C4F0036C1B0 /* libcoretls.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcoretls.tbd; path = usr/lib/libcoretls.tbd; sourceTree = SDKROOT; };
+		4460FB9A2F166C4F0036C1B0 /* libswiftWebKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftWebKit.tbd; path = Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/usr/lib/swift/libswiftWebKit.tbd; sourceTree = DEVELOPER_DIR; };
+		4460FB9B2F166C4F0036C1B0 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		4460FB9C2F166C4F0036C1B0 /* libllvm-lmdb.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libllvm-lmdb.tbd"; path = "usr/lib/libllvm-lmdb.tbd"; sourceTree = SDKROOT; };
+		4460FB9D2F166C4F0036C1B0 /* libswift_Volatile.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_Volatile.tbd; path = usr/lib/swift/libswift_Volatile.tbd; sourceTree = SDKROOT; };
+		4460FB9E2F166C4F0036C1B0 /* libnetworkextension.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libnetworkextension.tbd; path = usr/lib/libnetworkextension.tbd; sourceTree = SDKROOT; };
+		4460FB9F2F166C4F0036C1B0 /* ManagedAppDistribution.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedAppDistribution.framework; path = System/Library/Frameworks/ManagedAppDistribution.framework; sourceTree = SDKROOT; };
+		4460FBA02F166C4F0036C1B0 /* MultipeerConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MultipeerConnectivity.framework; path = System/Library/Frameworks/MultipeerConnectivity.framework; sourceTree = SDKROOT; };
+		4460FBA12F166C4F0036C1B0 /* SecurityUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SecurityUI.framework; path = System/Library/Frameworks/SecurityUI.framework; sourceTree = SDKROOT; };
+		4460FBA22F166C4F0036C1B0 /* PencilKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PencilKit.framework; path = System/Library/Frameworks/PencilKit.framework; sourceTree = SDKROOT; };
+		4460FBA32F166C4F0036C1B0 /* libproc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libproc.tbd; path = usr/lib/libproc.tbd; sourceTree = SDKROOT; };
+		4460FBA42F166C4F0036C1B0 /* ImagePlayground.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImagePlayground.framework; path = System/Library/Frameworks/ImagePlayground.framework; sourceTree = SDKROOT; };
+		4460FBA52F166C4F0036C1B0 /* libapp_launch_measurement.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libapp_launch_measurement.tbd; path = usr/lib/libapp_launch_measurement.tbd; sourceTree = SDKROOT; };
+		4460FBA62F166C4F0036C1B0 /* libdns_services.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libdns_services.tbd; path = usr/lib/libdns_services.tbd; sourceTree = SDKROOT; };
+		4460FBA72F166C4F0036C1B0 /* GroupActivities.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GroupActivities.framework; path = System/Library/Frameworks/GroupActivities.framework; sourceTree = SDKROOT; };
+		4460FBA82F166C4F0036C1B0 /* CoreTelephony.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreTelephony.framework; path = System/Library/Frameworks/CoreTelephony.framework; sourceTree = SDKROOT; };
+		4460FBA92F166C4F0036C1B0 /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = System/Library/Frameworks/SafariServices.framework; sourceTree = SDKROOT; };
+		4460FBAA2F166C4F0036C1B0 /* libswift_signal.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswift_signal.tbd; path = usr/lib/swift/libswift_signal.tbd; sourceTree = SDKROOT; };
+		4460FBAB2F166C500036C1B0 /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ARKit.framework; path = System/Library/Frameworks/ARKit.framework; sourceTree = SDKROOT; };
+		4460FBAC2F166C500036C1B0 /* CreateMLComponents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CreateMLComponents.framework; path = System/Library/Frameworks/CreateMLComponents.framework; sourceTree = SDKROOT; };
+		4460FBAD2F166C500036C1B0 /* IdentityDocumentServicesUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IdentityDocumentServicesUI.framework; path = System/Library/Frameworks/IdentityDocumentServicesUI.framework; sourceTree = SDKROOT; };
+		4460FBAE2F166C500036C1B0 /* libFDR.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libFDR.tbd; path = usr/lib/libFDR.tbd; sourceTree = SDKROOT; };
+		4460FBAF2F166C500036C1B0 /* libswiftMapKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftMapKit.tbd; path = usr/lib/swift/libswiftMapKit.tbd; sourceTree = SDKROOT; };
+		4460FBB02F166C500036C1B0 /* libspindump.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libspindump.tbd; path = usr/lib/libspindump.tbd; sourceTree = SDKROOT; };
+		4460FBB12F166C500036C1B0 /* libsp.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsp.tbd; path = usr/lib/libsp.tbd; sourceTree = SDKROOT; };
+		4460FBB22F166C500036C1B0 /* libAWDProtobufGCK.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAWDProtobufGCK.tbd; path = usr/lib/libAWDProtobufGCK.tbd; sourceTree = SDKROOT; };
+		4460FBB32F166C500036C1B0 /* libswiftSpeech.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftSpeech.tbd; path = usr/lib/swift/libswiftSpeech.tbd; sourceTree = SDKROOT; };
+		4460FBB42F166C500036C1B0 /* libswiftCoreData.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreData.tbd; path = usr/lib/swift/libswiftCoreData.tbd; sourceTree = SDKROOT; };
+		4460FBB52F166C500036C1B0 /* libnfrestore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libnfrestore.tbd; path = usr/lib/libnfrestore.tbd; sourceTree = SDKROOT; };
+		4460FBB62F166C500036C1B0 /* CarrierBundleUtilities.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = CarrierBundleUtilities.tbd; path = usr/lib/CarrierBundleUtilities.tbd; sourceTree = SDKROOT; };
+		4460FBB72F166C500036C1B0 /* CryptoKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CryptoKit.framework; path = System/Library/Frameworks/CryptoKit.framework; sourceTree = SDKROOT; };
+		4460FBB82F166C500036C1B0 /* AddressBook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBook.framework; path = System/Library/Frameworks/AddressBook.framework; sourceTree = SDKROOT; };
+		4460FBB92F166C500036C1B0 /* libswiftMetricKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftMetricKit.tbd; path = usr/lib/swift/libswiftMetricKit.tbd; sourceTree = SDKROOT; };
+		4460FBBA2F166C500036C1B0 /* libtzupdate.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libtzupdate.tbd; path = usr/lib/libtzupdate.tbd; sourceTree = SDKROOT; };
+		4460FBBB2F166C500036C1B0 /* Matter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Matter.framework; path = System/Library/Frameworks/Matter.framework; sourceTree = SDKROOT; };
+		4460FBBC2F166C500036C1B0 /* libswiftCoreAudio_Private.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreAudio_Private.tbd; path = Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/usr/lib/swift/libswiftCoreAudio_Private.tbd; sourceTree = DEVELOPER_DIR; };
+		4460FBBD2F166C500036C1B0 /* libtidy.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libtidy.tbd; path = usr/lib/libtidy.tbd; sourceTree = SDKROOT; };
+		4460FBBE2F166C500036C1B0 /* libeasyperf.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libeasyperf.tbd; path = usr/lib/libeasyperf.tbd; sourceTree = SDKROOT; };
+		4460FBBF2F166C500036C1B0 /* AppClip.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppClip.framework; path = System/Library/Frameworks/AppClip.framework; sourceTree = SDKROOT; };
+		4460FBC02F166C500036C1B0 /* libarchive.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libarchive.tbd; path = usr/lib/libarchive.tbd; sourceTree = SDKROOT; };
+		4460FBC12F166C500036C1B0 /* libCRFSuite0.12.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libCRFSuite0.12.tbd; path = usr/lib/libCRFSuite0.12.tbd; sourceTree = SDKROOT; };
+		4460FBC22F166C500036C1B0 /* TouchController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = TouchController.framework; path = System/Library/Frameworks/TouchController.framework; sourceTree = SDKROOT; };
+		4460FBC32F166C500036C1B0 /* libchannel.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libchannel.tbd; path = usr/lib/libchannel.tbd; sourceTree = SDKROOT; };
+		4460FBC42F166C500036C1B0 /* libIOAccessoryManager.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libIOAccessoryManager.tbd; path = usr/lib/libIOAccessoryManager.tbd; sourceTree = SDKROOT; };
+		4460FBC52F166C500036C1B0 /* libicucore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libicucore.tbd; path = usr/lib/libicucore.tbd; sourceTree = SDKROOT; };
+		4460FBC62F166C500036C1B0 /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
+		4460FBC72F166C500036C1B0 /* SharedWithYou.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SharedWithYou.framework; path = System/Library/Frameworks/SharedWithYou.framework; sourceTree = SDKROOT; };
+		4460FBC82F166C500036C1B0 /* GeoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GeoToolbox.framework; path = System/Library/Frameworks/GeoToolbox.framework; sourceTree = SDKROOT; };
+		4460FBC92F166C500036C1B0 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		4460FBCA2F166C500036C1B0 /* libswiftExtensionKit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftExtensionKit.tbd; path = usr/lib/swift/libswiftExtensionKit.tbd; sourceTree = SDKROOT; };
+		4460FBCB2F166C500036C1B0 /* liboah.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = liboah.tbd; path = usr/lib/liboah.tbd; sourceTree = SDKROOT; };
+		4460FBCC2F166C500036C1B0 /* libswiftNearbyInteraction.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftNearbyInteraction.tbd; path = usr/lib/swift/libswiftNearbyInteraction.tbd; sourceTree = SDKROOT; };
+		4460FBCD2F166C500036C1B0 /* libAppleArchive.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAppleArchive.tbd; path = usr/lib/libAppleArchive.tbd; sourceTree = SDKROOT; };
+		4460FBCE2F166C500036C1B0 /* libSystemHealth.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSystemHealth.tbd; path = usr/lib/libSystemHealth.tbd; sourceTree = SDKROOT; };
+		4460FBCF2F166C500036C1B0 /* libTelephonyBasebandDynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libTelephonyBasebandDynamic.tbd; path = usr/lib/libTelephonyBasebandDynamic.tbd; sourceTree = SDKROOT; };
+		4460FBD02F166C500036C1B0 /* XcodeKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XcodeKit.framework; path = Library/Frameworks/XcodeKit.framework; sourceTree = DEVELOPER_DIR; };
+		4460FBD12F166C500036C1B0 /* libutil1.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libutil1.0.tbd; path = usr/lib/libutil1.0.tbd; sourceTree = SDKROOT; };
+		4460FBD22F166C500036C1B0 /* PHASE.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PHASE.framework; path = System/Library/Frameworks/PHASE.framework; sourceTree = SDKROOT; };
+		4460FBD32F166C500036C1B0 /* libLLVM.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libLLVM.dylib; path = usr/lib/libLLVM.dylib; sourceTree = SDKROOT; };
+		4460FBD42F166C500036C1B0 /* libfire3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libfire3.tbd; path = usr/lib/libfire3.tbd; sourceTree = SDKROOT; };
+		4460FBD52F166C500036C1B0 /* libform.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libform.tbd; path = usr/lib/libform.tbd; sourceTree = SDKROOT; };
+		4460FBD62F166C500036C1B0 /* libc++experimental.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libc++experimental.a"; path = "usr/lib/libc++experimental.a"; sourceTree = SDKROOT; };
+		4460FBD72F166C500036C1B0 /* IdentityDocumentServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IdentityDocumentServices.framework; path = System/Library/Frameworks/IdentityDocumentServices.framework; sourceTree = SDKROOT; };
+		4460FBD82F166C500036C1B0 /* libmav_ipc_router_dynamic.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libmav_ipc_router_dynamic.tbd; path = usr/lib/libmav_ipc_router_dynamic.tbd; sourceTree = SDKROOT; };
+		4460FBD92F166C500036C1B0 /* libcryptex_core.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcryptex_core.tbd; path = usr/lib/libcryptex_core.tbd; sourceTree = SDKROOT; };
+		4460FBDA2F166C500036C1B0 /* ImageCaptureCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageCaptureCore.framework; path = System/Library/Frameworks/ImageCaptureCore.framework; sourceTree = SDKROOT; };
+		4460FBDB2F166C500036C1B0 /* MediaAccessibility.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaAccessibility.framework; path = System/Library/Frameworks/MediaAccessibility.framework; sourceTree = SDKROOT; };
+		4460FBDC2F166C500036C1B0 /* libPN548_API.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libPN548_API.tbd; path = usr/lib/libPN548_API.tbd; sourceTree = SDKROOT; };
+		4460FBDD2F166C500036C1B0 /* libLeaksAtExit.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libLeaksAtExit.tbd; path = usr/lib/libLeaksAtExit.tbd; sourceTree = SDKROOT; };
+		4460FBDE2F166C500036C1B0 /* libimage4.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libimage4.tbd; path = usr/lib/libimage4.tbd; sourceTree = SDKROOT; };
+		4460FBDF2F166C500036C1B0 /* StickerFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StickerFoundation.framework; path = System/Library/Frameworks/StickerFoundation.framework; sourceTree = SDKROOT; };
+		4460FBE02F166C500036C1B0 /* Accounts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accounts.framework; path = System/Library/Frameworks/Accounts.framework; sourceTree = SDKROOT; };
+		4460FBE12F166C500036C1B0 /* libswiftCoreImage.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftCoreImage.tbd; path = usr/lib/swift/libswiftCoreImage.tbd; sourceTree = SDKROOT; };
+		4460FBE22F166C510036C1B0 /* libcharset.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcharset.1.tbd; path = usr/lib/libcharset.1.tbd; sourceTree = SDKROOT; };
+		4460FBE32F166C510036C1B0 /* AddressBookUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBookUI.framework; path = System/Library/Frameworks/AddressBookUI.framework; sourceTree = SDKROOT; };
+		4460FBE42F166C510036C1B0 /* NaturalLanguage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NaturalLanguage.framework; path = System/Library/Frameworks/NaturalLanguage.framework; sourceTree = SDKROOT; };
+		4460FBE52F166C510036C1B0 /* Contacts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Contacts.framework; path = System/Library/Frameworks/Contacts.framework; sourceTree = SDKROOT; };
+		4460FBE62F166C510036C1B0 /* libenergytrace.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libenergytrace.tbd; path = usr/lib/libenergytrace.tbd; sourceTree = SDKROOT; };
+		4460FBE72F166C510036C1B0 /* libramrod.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libramrod.tbd; path = usr/lib/libramrod.tbd; sourceTree = SDKROOT; };
+		4460FBE82F166C510036C1B0 /* AVFAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFAudio.framework; path = System/Library/Frameworks/AVFAudio.framework; sourceTree = SDKROOT; };
+		4460FBE92F166C510036C1B0 /* UserNotificationsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotificationsUI.framework; path = System/Library/Frameworks/UserNotificationsUI.framework; sourceTree = SDKROOT; };
+		4460FBEA2F166C510036C1B0 /* libAXSafeCategoryBundle.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libAXSafeCategoryBundle.tbd; path = usr/lib/libAXSafeCategoryBundle.tbd; sourceTree = SDKROOT; };
+		4460FBEB2F166C510036C1B0 /* libLogRedirect.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libLogRedirect.tbd; path = usr/lib/libLogRedirect.tbd; sourceTree = SDKROOT; };
+		4460FBEC2F166C510036C1B0 /* IdentityLookup.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IdentityLookup.framework; path = System/Library/Frameworks/IdentityLookup.framework; sourceTree = SDKROOT; };
+		4460FBED2F166C510036C1B0 /* libBacktraceRecording.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libBacktraceRecording.tbd; path = usr/lib/libBacktraceRecording.tbd; sourceTree = SDKROOT; };
+		4460FBEE2F166C510036C1B0 /* libswiftos.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libswiftos.tbd; path = usr/lib/swift/libswiftos.tbd; sourceTree = SDKROOT; };
+		4460FBEF2F166C510036C1B0 /* libMainThreadChecker.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMainThreadChecker.tbd; path = usr/lib/libMainThreadChecker.tbd; sourceTree = SDKROOT; };
+		4460FBF02F166C510036C1B0 /* libcryptex.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcryptex.tbd; path = usr/lib/libcryptex.tbd; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +656,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4460F97D2F166C480036C1B0 /* Storage in Frameworks */,
+				4460F9752F166C2F0036C1B0 /* Auth in Frameworks */,
+				4460F9732F166C2B0036C1B0 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +669,7 @@
 			isa = PBXGroup;
 			children = (
 				442C32FE2F1535E800EA77A9 /* Street-shopping-app */,
+				4460F9712F166C2A0036C1B0 /* Frameworks */,
 				442C32FD2F1535E800EA77A9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +680,640 @@
 				442C32FC2F1535E800EA77A9 /* Street-shopping-app.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		4460F9712F166C2A0036C1B0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4460F9D32F166C490036C1B0 /* _Testing_Foundation.framework */,
+				4460FB2E2F166C4D0036C1B0 /* Accelerate.framework */,
+				4460FA122F166C4A0036C1B0 /* Accessibility.framework */,
+				4460FA272F166C4A0036C1B0 /* AccessorySetupKit.framework */,
+				4460FB142F166C4D0036C1B0 /* AccessoryTransportExtension.framework */,
+				4460FBE02F166C500036C1B0 /* Accounts.framework */,
+				4460F9932F166C490036C1B0 /* ACIPCBTLib.tbd */,
+				4460FB402F166C4E0036C1B0 /* ActivityKit.framework */,
+				4460FB1A2F166C4D0036C1B0 /* AdAttributionKit.framework */,
+				4460FBB82F166C500036C1B0 /* AddressBook.framework */,
+				4460FBE32F166C510036C1B0 /* AddressBookUI.framework */,
+				4460FAA82F166C4C0036C1B0 /* AdServices.framework */,
+				4460FB202F166C4D0036C1B0 /* AdSupport.framework */,
+				4460FA602F166C4B0036C1B0 /* AlarmKit.framework */,
+				4460FBBF2F166C500036C1B0 /* AppClip.framework */,
+				4460FA0F2F166C4A0036C1B0 /* AppIntents.framework */,
+				4460F9C52F166C490036C1B0 /* AppleConvergedTransport.tbd */,
+				4460F9A82F166C490036C1B0 /* AppMigrationKit.framework */,
+				4460FB842F166C4F0036C1B0 /* AppTrackingTransparency.framework */,
+				4460FBAB2F166C500036C1B0 /* ARKit.framework */,
+				4460F9CA2F166C490036C1B0 /* AssetsLibrary.framework */,
+				4460FB852F166C4F0036C1B0 /* Assignables.framework */,
+				4460FB972F166C4F0036C1B0 /* AudioToolbox.framework */,
+				4460F9CB2F166C490036C1B0 /* AudioUnit.framework */,
+				4460FA622F166C4B0036C1B0 /* AuthenticationServices.framework */,
+				4460FB472F166C4E0036C1B0 /* AutomatedDeviceEnrollment.framework */,
+				4460FB2D2F166C4D0036C1B0 /* AutomaticAssessmentConfiguration.framework */,
+				4460FBE82F166C510036C1B0 /* AVFAudio.framework */,
+				4460FA372F166C4A0036C1B0 /* AVFoundation.framework */,
+				4460F98F2F166C490036C1B0 /* AVKit.framework */,
+				4460F9E62F166C490036C1B0 /* AVRouting.framework */,
+				4460FA632F166C4B0036C1B0 /* BackgroundAssets.framework */,
+				4460F99D2F166C490036C1B0 /* BackgroundTasks.framework */,
+				4460FAD62F166C4C0036C1B0 /* BrowserEngineCore.framework */,
+				4460FB5F2F166C4E0036C1B0 /* BrowserEngineKit.framework */,
+				4460FACE2F166C4C0036C1B0 /* BrowserKit.framework */,
+				4460FB122F166C4D0036C1B0 /* BusinessChat.framework */,
+				4460FAF02F166C4C0036C1B0 /* CallKit.framework */,
+				4460F9B52F166C490036C1B0 /* CarKey.framework */,
+				4460F9D52F166C490036C1B0 /* CarPlay.framework */,
+				4460FBB62F166C500036C1B0 /* CarrierBundleUtilities.tbd */,
+				4460F9832F166C490036C1B0 /* CFNetwork.framework */,
+				4460FAC92F166C4C0036C1B0 /* Charts.framework */,
+				4460FB152F166C4D0036C1B0 /* Cinematic.framework */,
+				4460FA682F166C4B0036C1B0 /* ClassKit.framework */,
+				4460FAC72F166C4C0036C1B0 /* ClockKit.framework */,
+				4460FAF22F166C4D0036C1B0 /* CloudKit.framework */,
+				4460FA942F166C4B0036C1B0 /* ColorSync.framework */,
+				4460FB182F166C4D0036C1B0 /* Combine.framework */,
+				4460FADE2F166C4C0036C1B0 /* ContactProvider.framework */,
+				4460FBE52F166C510036C1B0 /* Contacts.framework */,
+				4460FB412F166C4E0036C1B0 /* ContactsUI.framework */,
+				4460F99C2F166C490036C1B0 /* CoreAudio.framework */,
+				4460F9D62F166C490036C1B0 /* CoreAudioKit.framework */,
+				4460F9A32F166C490036C1B0 /* CoreAudioTypes.framework */,
+				4460F9D42F166C490036C1B0 /* CoreBluetooth.framework */,
+				4460FAAB2F166C4C0036C1B0 /* CoreData.framework */,
+				4460FA222F166C4A0036C1B0 /* CoreFoundation.framework */,
+				4460FBC92F166C500036C1B0 /* CoreGraphics.framework */,
+				4460FACF2F166C4C0036C1B0 /* CoreHaptics.framework */,
+				4460FB6A2F166C4E0036C1B0 /* CoreImage.framework */,
+				4460FB0D2F166C4D0036C1B0 /* CoreLocation.framework */,
+				4460FA352F166C4A0036C1B0 /* CoreLocationUI.framework */,
+				4460FAE42F166C4C0036C1B0 /* CoreMedia.framework */,
+				4460F9982F166C490036C1B0 /* CoreMediaIO.framework */,
+				4460F9B92F166C490036C1B0 /* CoreMIDI.framework */,
+				4460FAB02F166C4C0036C1B0 /* CoreML.framework */,
+				4460FA092F166C4A0036C1B0 /* CoreMotion.framework */,
+				4460FB642F166C4E0036C1B0 /* CoreNFC.framework */,
+				4460FAA72F166C4B0036C1B0 /* CoreServices.framework */,
+				4460FAC12F166C4C0036C1B0 /* CoreSpotlight.framework */,
+				4460FBA82F166C4F0036C1B0 /* CoreTelephony.framework */,
+				4460FAB22F166C4C0036C1B0 /* CoreText.framework */,
+				4460FA422F166C4A0036C1B0 /* CoreTransferable.framework */,
+				4460FA6F2F166C4B0036C1B0 /* CoreVideo.framework */,
+				4460FB262F166C4D0036C1B0 /* CreateML.framework */,
+				4460FBAC2F166C500036C1B0 /* CreateMLComponents.framework */,
+				4460FBB72F166C500036C1B0 /* CryptoKit.framework */,
+				4460FA1C2F166C4A0036C1B0 /* CryptoTokenKit.framework */,
+				4460FB322F166C4D0036C1B0 /* DataDetection.framework */,
+				4460F9F02F166C490036C1B0 /* DeclaredAgeRange.framework */,
+				4460FA652F166C4B0036C1B0 /* DeveloperToolsSupport.framework */,
+				4460FA962F166C4B0036C1B0 /* DeviceActivity.framework */,
+				4460FB462F166C4E0036C1B0 /* DeviceCheck.framework */,
+				4460FA4C2F166C4A0036C1B0 /* DeviceDiscoveryExtension.framework */,
+				4460FB7A2F166C4F0036C1B0 /* DeviceDiscoveryUI.framework */,
+				4460FA9C2F166C4B0036C1B0 /* DockKit.framework */,
+				4460FB562F166C4E0036C1B0 /* EnergyKit.framework */,
+				4460F9E52F166C490036C1B0 /* EventKit.framework */,
+				4460FA4F2F166C4A0036C1B0 /* EventKitUI.framework */,
+				4460FB372F166C4E0036C1B0 /* ExposureNotification.framework */,
+				4460FA2F2F166C4A0036C1B0 /* ExtensionFoundation.framework */,
+				4460FB982F166C4F0036C1B0 /* ExtensionKit.framework */,
+				4460F9BA2F166C490036C1B0 /* ExternalAccessory.framework */,
+				4460FB422F166C4E0036C1B0 /* FamilyControls.framework */,
+				4460FB822F166C4F0036C1B0 /* FileProvider.framework */,
+				4460FB5B2F166C4E0036C1B0 /* FileProviderUI.framework */,
+				4460FA9D2F166C4B0036C1B0 /* FinanceKit.framework */,
+				4460FB4B2F166C4E0036C1B0 /* FinanceKitUI.framework */,
+				4460FA732F166C4B0036C1B0 /* Foundation.framework */,
+				4460FAD92F166C4C0036C1B0 /* FoundationModels.framework */,
+				4460F9D72F166C490036C1B0 /* GameController.framework */,
+				4460F9C62F166C490036C1B0 /* GameKit.framework */,
+				4460FB682F166C4E0036C1B0 /* GameplayKit.framework */,
+				4460FB612F166C4E0036C1B0 /* GameSave.framework */,
+				4460FBC82F166C500036C1B0 /* GeoToolbox.framework */,
+				4460FA512F166C4A0036C1B0 /* GLKit.framework */,
+				4460FBA72F166C4F0036C1B0 /* GroupActivities.framework */,
+				4460F9842F166C490036C1B0 /* GSS.framework */,
+				4460FB3E2F166C4E0036C1B0 /* HealthKit.framework */,
+				4460FB912F166C4F0036C1B0 /* HealthKitUI.framework */,
+				4460FAC32F166C4C0036C1B0 /* HomeKit.framework */,
+				4460FB0A2F166C4D0036C1B0 /* iAd.framework */,
+				4460FBD72F166C500036C1B0 /* IdentityDocumentServices.framework */,
+				4460FBAD2F166C500036C1B0 /* IdentityDocumentServicesUI.framework */,
+				4460FBEC2F166C510036C1B0 /* IdentityLookup.framework */,
+				4460FA462F166C4A0036C1B0 /* IdentityLookupUI.framework */,
+				4460FBDA2F166C500036C1B0 /* ImageCaptureCore.framework */,
+				4460FA6A2F166C4B0036C1B0 /* ImageIO.framework */,
+				4460FBA42F166C4F0036C1B0 /* ImagePlayground.framework */,
+				4460F9AF2F166C490036C1B0 /* Intents.framework */,
+				4460FAA62F166C4B0036C1B0 /* IntentsUI.framework */,
+				4460FB312F166C4D0036C1B0 /* InterfaceBuilderKit.framework */,
+				4460FA532F166C4B0036C1B0 /* IOKit.framework */,
+				4460FA6B2F166C4B0036C1B0 /* IOSurface.framework */,
+				4460FB7F2F166C4F0036C1B0 /* JavaScriptCore.framework */,
+				4460FAAF2F166C4C0036C1B0 /* JournalingSuggestions.framework */,
+				4460FA402F166C4A0036C1B0 /* libAccessibility.tbd */,
+				4460FA5E2F166C4B0036C1B0 /* libacmobileshim.tbd */,
+				4460F9872F166C490036C1B0 /* libafc.tbd */,
+				4460FA752F166C4B0036C1B0 /* libAHTRestore.tbd */,
+				4460F9AA2F166C490036C1B0 /* libAmber.tbd */,
+				4460FB632F166C4E0036C1B0 /* libamsupport.tbd */,
+				4460FB752F166C4F0036C1B0 /* libAONConnection.tbd */,
+				4460FBA52F166C4F0036C1B0 /* libapp_launch_measurement.tbd */,
+				4460FA252F166C4A0036C1B0 /* libapple_nghttp2.tbd */,
+				4460FBCD2F166C500036C1B0 /* libAppleArchive.tbd */,
+				4460F9FD2F166C4A0036C1B0 /* libAppleEXR.tbd */,
+				4460FB332F166C4D0036C1B0 /* libAppleHIDSWDFlash.tbd */,
+				4460FAB52F166C4C0036C1B0 /* libAppleSSE.tbd */,
+				4460FA7F2F166C4B0036C1B0 /* libAppleSSEExt.tbd */,
+				4460FB7D2F166C4F0036C1B0 /* libAppletTranslationLibrary.tbd */,
+				4460FB592F166C4E0036C1B0 /* libAppPatch.tbd */,
+				4460FBC02F166C500036C1B0 /* libarchive.tbd */,
+				4460FB062F166C4D0036C1B0 /* libarchive.2.tbd */,
+				4460F9A52F166C490036C1B0 /* libARI.tbd */,
+				4460F98C2F166C490036C1B0 /* libARIServer.tbd */,
+				4460FA852F166C4B0036C1B0 /* libATCommandStudioDynamic.tbd */,
+				4460F9B02F166C490036C1B0 /* libate.tbd */,
+				4460FAA12F166C4B0036C1B0 /* libAudioDSPCore.tbd */,
+				4460FA182F166C4A0036C1B0 /* libAudioIssueDetector.tbd */,
+				4460FB5D2F166C4E0036C1B0 /* libAudioStatistics.tbd */,
+				4460F9942F166C490036C1B0 /* libAudioToolboxUtility.tbd */,
+				4460F9A02F166C490036C1B0 /* libauthinstall.tbd */,
+				4460F97E2F166C490036C1B0 /* libAWDProtobufBluetooth.tbd */,
+				4460F9E92F166C490036C1B0 /* libAWDProtobufFacetime.tbd */,
+				4460FA082F166C4A0036C1B0 /* libAWDProtobufFacetimeiMessage.tbd */,
+				4460FBB22F166C500036C1B0 /* libAWDProtobufGCK.tbd */,
+				4460FAFB2F166C4D0036C1B0 /* libAWDProtobufLocation.tbd */,
+				4460FAE22F166C4C0036C1B0 /* libAWDSupport.tbd */,
+				4460F9B82F166C490036C1B0 /* libAWDSupportFramework.tbd */,
+				4460FBEA2F166C510036C1B0 /* libAXSafeCategoryBundle.tbd */,
+				4460FAB12F166C4C0036C1B0 /* libAXSpeechManager.tbd */,
+				4460FBED2F166C510036C1B0 /* libBacktraceRecording.tbd */,
+				4460FAE72F166C4C0036C1B0 /* libBasebandCommandDrivers.tbd */,
+				4460F9EF2F166C490036C1B0 /* libBasebandCommandDriversARI.tbd */,
+				4460FAFA2F166C4D0036C1B0 /* libBasebandCommandDriversMIPC.tbd */,
+				4460FAC82F166C4C0036C1B0 /* libBasebandCommandDriversQMI.tbd */,
+				4460FAB92F166C4C0036C1B0 /* libBasebandDiagnostics.tbd */,
+				4460FB4E2F166C4E0036C1B0 /* libBasebandManager.tbd */,
+				4460FA022F166C4A0036C1B0 /* libBasebandManagerDAL.tbd */,
+				4460FA662F166C4B0036C1B0 /* libBasebandManagerICE.tbd */,
+				4460FA1D2F166C4A0036C1B0 /* libBasebandSharedServices.tbd */,
+				4460F9E72F166C490036C1B0 /* libBASupport.tbd */,
+				4460FB552F166C4E0036C1B0 /* libBBUpdaterDynamic.tbd */,
+				4460FA102F166C4A0036C1B0 /* libBBUpdaterDynamic_stubs.tbd */,
+				4460FA0A2F166C4A0036C1B0 /* libBKDM1.tbd */,
+				4460FA4D2F166C4A0036C1B0 /* libBKDM2.tbd */,
+				4460F9902F166C490036C1B0 /* libboringssl.tbd */,
+				4460F9802F166C490036C1B0 /* libbsm.tbd */,
+				4460F9EC2F166C490036C1B0 /* libbsm.0.tbd */,
+				4460FA672F166C4B0036C1B0 /* libbz2.tbd */,
+				4460FA0B2F166C4A0036C1B0 /* libbz2.1.0.tbd */,
+				4460FAAA2F166C4C0036C1B0 /* libbz2.1.0.8.tbd */,
+				4460FB102F166C4D0036C1B0 /* libc.tbd */,
+				4460FB112F166C4D0036C1B0 /* libc++.tbd */,
+				4460FADD2F166C4C0036C1B0 /* libc++.1.tbd */,
+				4460FB1E2F166C4D0036C1B0 /* libc++abi.tbd */,
+				4460FBD62F166C500036C1B0 /* libc++experimental.a */,
+				4460FA522F166C4A0036C1B0 /* libc++polyfills.a */,
+				4460FAF72F166C4D0036C1B0 /* libCGPDFService.a */,
+				4460FBC32F166C500036C1B0 /* libchannel.tbd */,
+				4460FA472F166C4A0036C1B0 /* libcharset.tbd */,
+				4460FBE22F166C510036C1B0 /* libcharset.1.tbd */,
+				4460FAD52F166C4C0036C1B0 /* libChineseTokenizer.tbd */,
+				4460FABF2F166C4C0036C1B0 /* libcmark-gfm.tbd */,
+				4460FAF12F166C4C0036C1B0 /* libcmph.tbd */,
+				4460FB812F166C4F0036C1B0 /* libcompression.tbd */,
+				4460FA6C2F166C4B0036C1B0 /* libCoreEntitlements.tbd */,
+				4460FA2D2F166C4A0036C1B0 /* libCoreEntitlements_V2.tbd */,
+				4460FB792F166C4F0036C1B0 /* libCoreFP.tbd */,
+				4460FA5F2F166C4B0036C1B0 /* libCoreKE.tbd */,
+				4460F98B2F166C490036C1B0 /* libCoreLSKD.tbd */,
+				4460FB392F166C4E0036C1B0 /* libcoreroutine.tbd */,
+				4460FB992F166C4F0036C1B0 /* libcoretls.tbd */,
+				4460F9862F166C490036C1B0 /* libcoretls_cfhelpers.tbd */,
+				4460FA772F166C4B0036C1B0 /* libCRFSuite.tbd */,
+				4460FBC12F166C500036C1B0 /* libCRFSuite0.12.tbd */,
+				4460FBF02F166C510036C1B0 /* libcryptex.tbd */,
+				4460FBD92F166C500036C1B0 /* libcryptex_core.tbd */,
+				4460F9D92F166C490036C1B0 /* libcryptex_interface.tbd */,
+				4460FAC42F166C4C0036C1B0 /* libcryptex_trampoline.tbd */,
+				4460F99E2F166C490036C1B0 /* libCTGreenTeaLogger.tbd */,
+				4460FAAD2F166C4C0036C1B0 /* libcupolicy.tbd */,
+				4460FB0C2F166C4D0036C1B0 /* libcurses.tbd */,
+				4460FAF62F166C4D0036C1B0 /* libdbm.tbd */,
+				4460F9E22F166C490036C1B0 /* libDHCPServer.tbd */,
+				4460FA3E2F166C4A0036C1B0 /* libDHCPServer.A.tbd */,
+				4460FA8E2F166C4B0036C1B0 /* libdl.tbd */,
+				4460FBA62F166C4F0036C1B0 /* libdns_services.tbd */,
+				4460FB242F166C4D0036C1B0 /* libdpfu.tbd */,
+				4460FB032F166C4D0036C1B0 /* libdscsym.tbd */,
+				4460FBBE2F166C500036C1B0 /* libeasyperf.tbd */,
+				4460FA192F166C4A0036C1B0 /* libedit.tbd */,
+				4460F9E82F166C490036C1B0 /* libedit.2.tbd */,
+				4460FAF42F166C4D0036C1B0 /* libedit.3.tbd */,
+				4460F97F2F166C490036C1B0 /* libedit.3.0.tbd */,
+				4460FBE62F166C510036C1B0 /* libenergytrace.tbd */,
+				4460FB382F166C4E0036C1B0 /* libETLDIAGLoggingDynamic.tbd */,
+				4460FAB82F166C4C0036C1B0 /* libETLDLFDynamic.tbd */,
+				4460F9CC2F166C490036C1B0 /* libETLDLOADCoreDumpDynamic.tbd */,
+				4460FB3F2F166C4E0036C1B0 /* libETLDLOADDynamic.tbd */,
+				4460FA862F166C4B0036C1B0 /* libETLDMCDynamic.tbd */,
+				4460FAE32F166C4C0036C1B0 /* libETLDynamic.tbd */,
+				4460FB8D2F166C4F0036C1B0 /* libETLEFSDumpDynamic.tbd */,
+				4460FA292F166C4A0036C1B0 /* libETLSAHDynamic.tbd */,
+				4460FB802F166C4F0036C1B0 /* libexpat.tbd */,
+				4460FA1E2F166C4A0036C1B0 /* libexpat.1.tbd */,
+				4460FA202F166C4A0036C1B0 /* libexslt.tbd */,
+				4460F9E42F166C490036C1B0 /* libexslt.0.tbd */,
+				4460F9922F166C490036C1B0 /* libextension.tbd */,
+				4460FBAE2F166C500036C1B0 /* libFDR.tbd */,
+				4460F9C22F166C490036C1B0 /* libFDRDecode.tbd */,
+				4460FB902F166C4F0036C1B0 /* libffi.tbd */,
+				4460F9912F166C490036C1B0 /* libffi-trampolines.tbd */,
+				4460FBD42F166C500036C1B0 /* libfire3.tbd */,
+				4460FAAE2F166C4C0036C1B0 /* libfire6.tbd */,
+				4460FAB62F166C4C0036C1B0 /* libfire7.tbd */,
+				4460FBD52F166C500036C1B0 /* libform.tbd */,
+				4460FB782F166C4F0036C1B0 /* libform.5.4.tbd */,
+				4460F9DA2F166C490036C1B0 /* libFosl_dynamic.tbd */,
+				4460FB302F166C4D0036C1B0 /* libgermantok.tbd */,
+				4460F9812F166C490036C1B0 /* libglInterpose.tbd */,
+				4460FAD42F166C4C0036C1B0 /* libgmalloc.tbd */,
+				4460FAC52F166C4C0036C1B0 /* libHDLCDynamic.tbd */,
+				4460FB7E2F166C4F0036C1B0 /* libheimdal-asn1.tbd */,
+				4460FA882F166C4B0036C1B0 /* libheimdalasn1.tbd */,
+				4460FA572F166C4B0036C1B0 /* libHSFilerDynamic.tbd */,
+				4460FA1A2F166C4A0036C1B0 /* libhvf.tbd */,
+				4460FAE02F166C4C0036C1B0 /* libhwtrace.tbd */,
+				4460F9EA2F166C490036C1B0 /* libICEClient.tbd */,
+				4460FA062F166C4A0036C1B0 /* libiconv.tbd */,
+				4460FB012F166C4D0036C1B0 /* libiconv.2.tbd */,
+				4460FBC52F166C500036C1B0 /* libicucore.tbd */,
+				4460FB962F166C4F0036C1B0 /* libicucore.A.tbd */,
+				4460FBDE2F166C500036C1B0 /* libimage4.tbd */,
+				4460FABA2F166C4C0036C1B0 /* libimg4.tbd */,
+				4460F9D12F166C490036C1B0 /* libindus.tbd */,
+				4460FA232F166C4A0036C1B0 /* libInFieldCollection.tbd */,
+				4460FA362F166C4A0036C1B0 /* libinfo.tbd */,
+				4460FB6B2F166C4E0036C1B0 /* libIOABP.tbd */,
+				4460FBC42F166C500036C1B0 /* libIOAccessoryManager.tbd */,
+				4460F9AD2F166C490036C1B0 /* libIOACIPC.tbd */,
+				4460FA4B2F166C4A0036C1B0 /* libIOACIPCBB.tbd */,
+				4460FB6F2F166C4E0036C1B0 /* libIOReport.tbd */,
+				4460F9F92F166C4A0036C1B0 /* libipsec.tbd */,
+				4460FADB2F166C4C0036C1B0 /* libipsec.A.tbd */,
+				4460FB572F166C4E0036C1B0 /* libKTLDynamic.tbd */,
+				4460F9852F166C490036C1B0 /* libktrace.tbd */,
+				4460FA562F166C4B0036C1B0 /* liblangid.tbd */,
+				4460FBDD2F166C500036C1B0 /* libLeaksAtExit.tbd */,
+				4460FBD32F166C500036C1B0 /* libLLVM.dylib */,
+				4460FA7C2F166C4B0036C1B0 /* libLLVM.tbd */,
+				4460FA142F166C4A0036C1B0 /* libllvm-flatbuffers.dylib */,
+				4460F9A92F166C490036C1B0 /* libllvm-flatbuffers.tbd */,
+				4460F9BD2F166C490036C1B0 /* libllvm-lmdb.dylib */,
+				4460FB9C2F166C4F0036C1B0 /* libllvm-lmdb.tbd */,
+				4460FA502F166C4A0036C1B0 /* liblockdown.tbd */,
+				4460FBEB2F166C510036C1B0 /* libLogRedirect.tbd */,
+				4460F9CE2F166C490036C1B0 /* liblzma.tbd */,
+				4460FB4D2F166C4E0036C1B0 /* liblzma.5.tbd */,
+				4460F9BE2F166C490036C1B0 /* libm.tbd */,
+				4460FBEF2F166C510036C1B0 /* libMainThreadChecker.tbd */,
+				4460FA8F2F166C4B0036C1B0 /* libmarisa.tbd */,
+				4460FA902F166C4B0036C1B0 /* libMatch.tbd */,
+				4460FB932F166C4F0036C1B0 /* libMatch.1.tbd */,
+				4460FBD82F166C500036C1B0 /* libmav_ipc_router_dynamic.tbd */,
+				4460F9A12F166C490036C1B0 /* libmd.tbd */,
+				4460FA8C2F166C4B0036C1B0 /* libmdns.tbd */,
+				4460FAD72F166C4C0036C1B0 /* libmecab.tbd */,
+				4460FB652F166C4E0036C1B0 /* libmecabra.tbd */,
+				4460FB002F166C4D0036C1B0 /* libMemoryResourceException.tbd */,
+				4460FA3B2F166C4A0036C1B0 /* libmenu.tbd */,
+				4460F9C82F166C490036C1B0 /* libmenu.5.4.tbd */,
+				4460FA072F166C4A0036C1B0 /* libMIPCSdk.tbd */,
+				4460FA132F166C4A0036C1B0 /* libmis.tbd */,
+				4460FA002F166C4A0036C1B0 /* libmobileassetd.tbd */,
+				4460FA3F2F166C4A0036C1B0 /* libMobileCheckpoint.tbd */,
+				4460FAED2F166C4C0036C1B0 /* libMobileGestalt.tbd */,
+				4460FACB2F166C4C0036C1B0 /* libMobileGestaltExtensions.tbd */,
+				4460F9ED2F166C490036C1B0 /* libmorphun.tbd */,
+				4460FA302F166C4A0036C1B0 /* libmrc.tbd */,
+				4460FB7B2F166C4F0036C1B0 /* libMTLHud.tbd */,
+				4460F9B22F166C490036C1B0 /* libncurses.tbd */,
+				4460FB692F166C4E0036C1B0 /* libncurses.5.tbd */,
+				4460F9E32F166C490036C1B0 /* libncurses.5.4.tbd */,
+				4460FA832F166C4B0036C1B0 /* libnetwork.tbd */,
+				4460FB9E2F166C4F0036C1B0 /* libnetworkextension.tbd */,
+				4460F9AC2F166C490036C1B0 /* libNFC_Comet.tbd */,
+				4460F9C72F166C490036C1B0 /* libNFC_HAL.tbd */,
+				4460FBB52F166C500036C1B0 /* libnfrestore.tbd */,
+				4460FA642F166C4B0036C1B0 /* libnfshared.tbd */,
+				4460FB8C2F166C4F0036C1B0 /* libnfstorage.tbd */,
+				4460FA0D2F166C4A0036C1B0 /* libnwswifttls.tbd */,
+				4460FBCB2F166C500036C1B0 /* liboah.tbd */,
+				4460F9B62F166C490036C1B0 /* libobjc.tbd */,
+				4460FB502F166C4E0036C1B0 /* libobjc-trampolines.tbd */,
+				4460FB882F166C4F0036C1B0 /* libobjc.A.tbd */,
+				4460FA262F166C4A0036C1B0 /* libolaf.tbd */,
+				4460F98E2F166C490036C1B0 /* libopenthread-rcp2.a */,
+				4460FB132F166C4D0036C1B0 /* libpanel.tbd */,
+				4460FB072F166C4D0036C1B0 /* libpanel.5.4.tbd */,
+				4460F9FE2F166C4A0036C1B0 /* libParallelCompression.tbd */,
+				4460FB8F2F166C4F0036C1B0 /* libpartition2_dynamic.tbd */,
+				4460FA322F166C4A0036C1B0 /* libPCITransport.tbd */,
+				4460FA7B2F166C4B0036C1B0 /* libperfcheck.tbd */,
+				4460FBDC2F166C500036C1B0 /* libPN548_API.tbd */,
+				4460FA7A2F166C4B0036C1B0 /* libpoll.tbd */,
+				4460FA152F166C4A0036C1B0 /* libPPM.tbd */,
+				4460FA872F166C4B0036C1B0 /* libPPMDataModel.tbd */,
+				4460FB952F166C4F0036C1B0 /* libprequelite.tbd */,
+				4460FBA32F166C4F0036C1B0 /* libproc.tbd */,
+				4460FB702F166C4F0036C1B0 /* libprotobuf.tbd */,
+				4460FB092F166C4D0036C1B0 /* libprotobuf-lite.tbd */,
+				4460FA6E2F166C4B0036C1B0 /* libpthread.tbd */,
+				4460FA1F2F166C4A0036C1B0 /* libQMIParserDynamic.tbd */,
+				4460FB1D2F166C4D0036C1B0 /* libquic.tbd */,
+				4460FBE72F166C510036C1B0 /* libramrod.tbd */,
+				4460FB5C2F166C4E0036C1B0 /* libreadline.tbd */,
+				4460FA0E2F166C4A0036C1B0 /* librealtime_safety.tbd */,
+				4460FA052F166C4A0036C1B0 /* libRemoteTelephonyTransport.tbd */,
+				4460FAA02F166C4B0036C1B0 /* libresolv.tbd */,
+				4460FB232F166C4D0036C1B0 /* libresolv.9.tbd */,
+				4460FA282F166C4A0036C1B0 /* libReverseProxyDevice.tbd */,
+				4460FA912F166C4B0036C1B0 /* libRoseBooter.tbd */,
+				4460FAF32F166C4D0036C1B0 /* libRosetta.tbd */,
+				4460FA892F166C4B0036C1B0 /* libRPAC.tbd */,
+				4460FB352F166C4E0036C1B0 /* librpcsvc.tbd */,
+				4460FA2E2F166C4A0036C1B0 /* libsandbox.tbd */,
+				4460FAC62F166C4C0036C1B0 /* libsandbox.1.tbd */,
+				4460FA012F166C4A0036C1B0 /* libsbuf.tbd */,
+				4460F9C02F166C490036C1B0 /* libSCLM.tbd */,
+				4460FA542F166C4B0036C1B0 /* libSecureMAHelper.tbd */,
+				4460FB4F2F166C4E0036C1B0 /* libSESShared.tbd */,
+				4460F98A2F166C490036C1B0 /* libskit.tbd */,
+				4460F9F62F166C4A0036C1B0 /* libSLAMDynamic.tbd */,
+				4460FA692F166C4B0036C1B0 /* libSMC.tbd */,
+				4460F9FA2F166C4A0036C1B0 /* libSoftwareUpdateSSO.tbd */,
+				4460FBB12F166C500036C1B0 /* libsp.tbd */,
+				4460FA812F166C4B0036C1B0 /* libSpatial.tbd */,
+				4460FBB02F166C500036C1B0 /* libspindump.tbd */,
+				4460FB172F166C4D0036C1B0 /* libsqlite3.tbd */,
+				4460FA3C2F166C4A0036C1B0 /* libsqlite3.0.tbd */,
+				4460F9DE2F166C490036C1B0 /* libswift_Builtin_float.tbd */,
+				4460FB892F166C4F0036C1B0 /* libswift_Concurrency.tbd */,
+				4460FA382F166C4A0036C1B0 /* libswift_DarwinFoundation1.tbd */,
+				4460FA982F166C4B0036C1B0 /* libswift_DarwinFoundation2.tbd */,
+				4460FA992F166C4B0036C1B0 /* libswift_DarwinFoundation3.tbd */,
+				4460FAE92F166C4C0036C1B0 /* libswift_errno.tbd */,
+				4460FB1C2F166C4D0036C1B0 /* libswift_math.tbd */,
+				4460FB672F166C4E0036C1B0 /* libswift_RegexParser.tbd */,
+				4460FBAA2F166C4F0036C1B0 /* libswift_signal.tbd */,
+				4460F9B12F166C490036C1B0 /* libswift_stdio.tbd */,
+				4460FB862F166C4F0036C1B0 /* libswift_StringProcessing.tbd */,
+				4460FADF2F166C4C0036C1B0 /* libswift_time.tbd */,
+				4460FB9D2F166C4F0036C1B0 /* libswift_Volatile.tbd */,
+				4460FB2F2F166C4D0036C1B0 /* libswiftAccelerate.tbd */,
+				4460FAB42F166C4C0036C1B0 /* libswiftAppleArchive.tbd */,
+				4460FB622F166C4E0036C1B0 /* libswiftARKit.tbd */,
+				4460FA032F166C4A0036C1B0 /* libswiftAssetsLibrary.tbd */,
+				4460F9B72F166C490036C1B0 /* libswiftAVFoundation.tbd */,
+				4460F9C42F166C490036C1B0 /* libswiftCallKit.tbd */,
+				4460FA9E2F166C4B0036C1B0 /* libswiftCarPlay.tbd */,
+				4460FB8B2F166C4F0036C1B0 /* libswiftCloudKit.tbd */,
+				4460F99A2F166C490036C1B0 /* libswiftCompatibilitySpan.tbd */,
+				4460F9F32F166C490036C1B0 /* libswiftCompression.tbd */,
+				4460FB452F166C4E0036C1B0 /* libswiftContacts.tbd */,
+				4460FB1F2F166C4D0036C1B0 /* libswiftCore.tbd */,
+				4460F9D22F166C490036C1B0 /* libswiftCoreAudio.tbd */,
+				4460FBBC2F166C500036C1B0 /* libswiftCoreAudio_Private.tbd */,
+				4460FBB42F166C500036C1B0 /* libswiftCoreData.tbd */,
+				4460FB192F166C4D0036C1B0 /* libswiftCoreFoundation.tbd */,
+				4460FB6C2F166C4E0036C1B0 /* libswiftCoreGraphics.tbd */,
+				4460FBE12F166C500036C1B0 /* libswiftCoreImage.tbd */,
+				4460FB432F166C4E0036C1B0 /* libswiftCoreLocation.tbd */,
+				4460FB482F166C4E0036C1B0 /* libswiftCoreMedia.tbd */,
+				4460FB082F166C4D0036C1B0 /* libswiftCoreMIDI.tbd */,
+				4460FAEA2F166C4C0036C1B0 /* libswiftCoreML.tbd */,
+				4460FB0E2F166C4D0036C1B0 /* libswiftCoreNFC.tbd */,
+				4460FA332F166C4A0036C1B0 /* libswiftCryptoTokenKit.tbd */,
+				4460FACA2F166C4C0036C1B0 /* libswiftDarwin.tbd */,
+				4460FB5E2F166C4E0036C1B0 /* libswiftDataDetection.tbd */,
+				4460FB052F166C4D0036C1B0 /* libswiftDemangle.tbd */,
+				4460FA712F166C4B0036C1B0 /* libswiftDispatch.tbd */,
+				4460FB662F166C4E0036C1B0 /* libswiftDistributed.tbd */,
+				4460F9E02F166C490036C1B0 /* libswiftExtensionFoundation.tbd */,
+				4460FBCA2F166C500036C1B0 /* libswiftExtensionKit.tbd */,
+				4460FAA22F166C4B0036C1B0 /* libswiftFileProvider.tbd */,
+				4460FA582F166C4B0036C1B0 /* libswiftFoundation.tbd */,
+				4460FAF52F166C4D0036C1B0 /* libswiftGameplayKit.tbd */,
+				4460F9F42F166C4A0036C1B0 /* libswiftGLKit.tbd */,
+				4460FAB32F166C4C0036C1B0 /* libswiftHealthKit.tbd */,
+				4460FAD22F166C4C0036C1B0 /* libswiftHomeKit.tbd */,
+				4460FADC2F166C4C0036C1B0 /* libswiftIdentityLookup.tbd */,
+				4460FAEC2F166C4C0036C1B0 /* libswiftIntents.tbd */,
+				4460FBAF2F166C500036C1B0 /* libswiftMapKit.tbd */,
+				4460FAD82F166C4C0036C1B0 /* libswiftMediaPlayer.tbd */,
+				4460F9F52F166C4A0036C1B0 /* libswiftMetal.tbd */,
+				4460FA412F166C4A0036C1B0 /* libswiftMetalKit.tbd */,
+				4460FBB92F166C500036C1B0 /* libswiftMetricKit.tbd */,
+				4460FA9F2F166C4B0036C1B0 /* libswiftMLCompute.tbd */,
+				4460FAD02F166C4C0036C1B0 /* libswiftModelIO.tbd */,
+				4460FB272F166C4D0036C1B0 /* libswiftNaturalLanguage.tbd */,
+				4460FBCC2F166C500036C1B0 /* libswiftNearbyInteraction.tbd */,
+				4460F9822F166C490036C1B0 /* libswiftNetwork.tbd */,
+				4460FA7E2F166C4B0036C1B0 /* libswiftObjectiveC.tbd */,
+				4460FA312F166C4A0036C1B0 /* libswiftObservation.tbd */,
+				4460FBEE2F166C510036C1B0 /* libswiftos.tbd */,
+				4460FB732F166C4F0036C1B0 /* libswiftOSLog.tbd */,
+				4460FA9A2F166C4B0036C1B0 /* libswiftPassKit.tbd */,
+				4460F9CD2F166C490036C1B0 /* libswiftPencilKit.tbd */,
+				4460FA802F166C4B0036C1B0 /* libswiftPhotos.tbd */,
+				4460FB7C2F166C4F0036C1B0 /* libswiftPhotosUI.tbd */,
+				4460FA952F166C4B0036C1B0 /* libswiftQuartzCore.tbd */,
+				4460FB442F166C4E0036C1B0 /* libswiftQuickLook.tbd */,
+				4460FB582F166C4E0036C1B0 /* libswiftRegexBuilder.tbd */,
+				4460FAFC2F166C4D0036C1B0 /* libswiftRemoteMirror.tbd */,
+				4460FA782F166C4B0036C1B0 /* libswiftSceneKit.tbd */,
+				4460FB772F166C4F0036C1B0 /* libswiftShazamKit.tbd */,
+				4460F9C32F166C490036C1B0 /* libswiftsimd.tbd */,
+				4460FB712F166C4F0036C1B0 /* libswiftSoundAnalysis.tbd */,
+				4460F9FB2F166C4A0036C1B0 /* libswiftSoundAnalysis_Private.tbd */,
+				4460F9DB2F166C490036C1B0 /* libswiftSpatial.tbd */,
+				4460FBB32F166C500036C1B0 /* libswiftSpeech.tbd */,
+				4460F9A42F166C490036C1B0 /* libswiftSpriteKit.tbd */,
+				4460FAD32F166C4C0036C1B0 /* libswiftSwiftOnoneSupport.tbd */,
+				4460FAEE2F166C4C0036C1B0 /* libswiftSynchronization.tbd */,
+				4460FAFD2F166C4D0036C1B0 /* libswiftsys_time.tbd */,
+				4460FA8A2F166C4B0036C1B0 /* libswiftSystem.tbd */,
+				4460F9A62F166C490036C1B0 /* libswiftSystem_Foundation.tbd */,
+				4460F9C92F166C490036C1B0 /* libswiftUIKit.tbd */,
+				4460F9BF2F166C490036C1B0 /* libswiftUniformTypeIdentifiers.tbd */,
+				4460FA162F166C4A0036C1B0 /* libswiftunistd.tbd */,
+				4460FA592F166C4B0036C1B0 /* libswiftVideoToolbox.tbd */,
+				4460FB3C2F166C4E0036C1B0 /* libswiftVision.tbd */,
+				4460FB9A2F166C4F0036C1B0 /* libswiftWebKit.tbd */,
+				4460FAA92F166C4C0036C1B0 /* libswiftXPC.tbd */,
+				4460FA432F166C4A0036C1B0 /* libsysdiagnose.tbd */,
+				4460FABB2F166C4C0036C1B0 /* libsysmon.tbd */,
+				4460F99B2F166C490036C1B0 /* libSystem.tbd */,
+				4460F9AB2F166C490036C1B0 /* libSystem_asan.tbd */,
+				4460FA392F166C4A0036C1B0 /* libSystem.B.tbd */,
+				4460FA762F166C4B0036C1B0 /* libSystem.B_asan.tbd */,
+				4460FBCE2F166C500036C1B0 /* libSystemHealth.tbd */,
+				4460FACC2F166C4C0036C1B0 /* libsystemstats.tbd */,
+				4460FAE12F166C4C0036C1B0 /* libtailspin.tbd */,
+				4460FBCF2F166C500036C1B0 /* libTelephonyBasebandDynamic.tbd */,
+				4460FAEF2F166C4C0036C1B0 /* libTelephonyCapabilities.tbd */,
+				4460FAAC2F166C4C0036C1B0 /* libTelephonyDebugDynamic.tbd */,
+				4460FACD2F166C4C0036C1B0 /* libTelephonyIOKitDynamic.tbd */,
+				4460FB342F166C4E0036C1B0 /* libTelephonyUSBDynamic.tbd */,
+				4460FB512F166C4E0036C1B0 /* libTelephonyUtilDynamic.tbd */,
+				4460FA5D2F166C4B0036C1B0 /* libtermcap.tbd */,
+				4460FB252F166C4D0036C1B0 /* libThaiTokenizer.tbd */,
+				4460FBBD2F166C500036C1B0 /* libtidy.tbd */,
+				4460FB762F166C4F0036C1B0 /* libtidy.A.tbd */,
+				4460FA2C2F166C4A0036C1B0 /* libTiSerialFlasher.tbd */,
+				4460FA822F166C4B0036C1B0 /* libTLE.tbd */,
+				4460FBBA2F166C500036C1B0 /* libtzupdate.tbd */,
+				4460FAE62F166C4C0036C1B0 /* libUSBCfwflasher.tbd */,
+				4460FB0B2F166C4D0036C1B0 /* libusrtcp.tbd */,
+				4460FA1B2F166C4A0036C1B0 /* libutil.tbd */,
+				4460FBD12F166C500036C1B0 /* libutil1.0.tbd */,
+				4460F9F12F166C490036C1B0 /* libViewDebuggerSupport.tbd */,
+				4460FA612F166C4B0036C1B0 /* libVinylNonUpdater.tbd */,
+				4460FA842F166C4B0036C1B0 /* libWAPI.tbd */,
+				4460FB872F166C4F0036C1B0 /* libWirelessAudioIPC.tbd */,
+				4460FB522F166C4E0036C1B0 /* libWISSupport.tbd */,
+				4460F9EE2F166C490036C1B0 /* libxml2.tbd */,
+				4460FB3D2F166C4E0036C1B0 /* libxml2.2.tbd */,
+				4460FA112F166C4A0036C1B0 /* libxo.tbd */,
+				4460FB022F166C4D0036C1B0 /* libxpc_datastores.tbd */,
+				4460FA0C2F166C4A0036C1B0 /* libxslt.tbd */,
+				4460FAA32F166C4B0036C1B0 /* libxslt.1.tbd */,
+				4460F9882F166C490036C1B0 /* libz.tbd */,
+				4460FB6D2F166C4E0036C1B0 /* libz.1.tbd */,
+				4460F9CF2F166C490036C1B0 /* libz.1.1.3.tbd */,
+				4460FABC2F166C4C0036C1B0 /* libz.1.2.5.tbd */,
+				4460FAFE2F166C4D0036C1B0 /* libz.1.2.8.tbd */,
+				4460F9F72F166C4A0036C1B0 /* libz.1.2.11.tbd */,
+				4460FB212F166C4D0036C1B0 /* libz.1.2.12.tbd */,
+				4460FB6E2F166C4E0036C1B0 /* LightweightCodeRequirements.framework */,
+				4460FA2A2F166C4A0036C1B0 /* LinkPresentation.framework */,
+				4460F9892F166C490036C1B0 /* LiveCommunicationKit.framework */,
+				4460F9F82F166C4A0036C1B0 /* LiveExecutionResultsRuntime.framework */,
+				4460FB362F166C4E0036C1B0 /* LocalAuthentication.framework */,
+				4460FB532F166C4E0036C1B0 /* LocalAuthenticationEmbeddedUI.framework */,
+				4460FAA42F166C4B0036C1B0 /* LockedCameraCapture.framework */,
+				4460FA702F166C4B0036C1B0 /* ManagedApp.framework */,
+				4460FB9F2F166C4F0036C1B0 /* ManagedAppDistribution.framework */,
+				4460FB1B2F166C4D0036C1B0 /* ManagedSettings.framework */,
+				4460F9DD2F166C490036C1B0 /* ManagedSettingsUI.framework */,
+				4460FA922F166C4B0036C1B0 /* MapKit.framework */,
+				4460FB722F166C4F0036C1B0 /* MarketplaceKit.framework */,
+				4460FBBB2F166C500036C1B0 /* Matter.framework */,
+				4460F9A22F166C490036C1B0 /* MatterSupport.framework */,
+				4460FBDB2F166C500036C1B0 /* MediaAccessibility.framework */,
+				4460F9FC2F166C4A0036C1B0 /* MediaPlayer.framework */,
+				4460FA972F166C4B0036C1B0 /* MediaSetup.framework */,
+				4460FB162F166C4D0036C1B0 /* MediaToolbox.framework */,
+				4460FBC62F166C500036C1B0 /* Messages.framework */,
+				4460F9BB2F166C490036C1B0 /* MessageUI.framework */,
+				4460FB9B2F166C4F0036C1B0 /* Metal.framework */,
+				4460FA442F166C4A0036C1B0 /* MetalFX.framework */,
+				4460FB942F166C4F0036C1B0 /* MetalKit.framework */,
+				4460FB3A2F166C4E0036C1B0 /* MetalPerformancePrimitives.framework */,
+				4460FB282F166C4D0036C1B0 /* MetalPerformanceShaders.framework */,
+				4460FB222F166C4D0036C1B0 /* MetalPerformanceShadersGraph.framework */,
+				4460F9962F166C490036C1B0 /* MetricKit.framework */,
+				4460FB742F166C4F0036C1B0 /* MLCompute.framework */,
+				4460FA7D2F166C4B0036C1B0 /* MobileCoreServices.framework */,
+				4460F9952F166C490036C1B0 /* ModelIO.framework */,
+				4460FBA02F166C4F0036C1B0 /* MultipeerConnectivity.framework */,
+				4460FA4A2F166C4A0036C1B0 /* MusicKit.framework */,
+				4460FBE42F166C510036C1B0 /* NaturalLanguage.framework */,
+				4460FAB72F166C4C0036C1B0 /* NearbyInteraction.framework */,
+				4460FA482F166C4A0036C1B0 /* Network.framework */,
+				4460FA242F166C4A0036C1B0 /* NetworkExtension.framework */,
+				4460FAEB2F166C4C0036C1B0 /* NotificationCenter.framework */,
+				4460FA5A2F166C4B0036C1B0 /* OpenAL.framework */,
+				4460FA8D2F166C4B0036C1B0 /* OpenGLES.framework */,
+				4460FA212F166C4A0036C1B0 /* OSLog.framework */,
+				4460F9FF2F166C4A0036C1B0 /* PaperKit.framework */,
+				4460FA792F166C4B0036C1B0 /* PassKit.framework */,
+				4460FB492F166C4E0036C1B0 /* PDFKit.framework */,
+				4460FBA22F166C4F0036C1B0 /* PencilKit.framework */,
+				4460FA5B2F166C4B0036C1B0 /* PermissionKit.framework */,
+				4460FBD22F166C500036C1B0 /* PHASE.framework */,
+				4460FB832F166C4F0036C1B0 /* Photos.framework */,
+				4460F9E12F166C490036C1B0 /* PhotosUI.framework */,
+				4460FADA2F166C4C0036C1B0 /* ProximityReader.framework */,
+				4460FA042F166C4A0036C1B0 /* PushKit.framework */,
+				4460F9C12F166C490036C1B0 /* PushToTalk.framework */,
+				4460F9F22F166C490036C1B0 /* Python3.framework */,
+				4460FB4C2F166C4E0036C1B0 /* QuartzCore.framework */,
+				4460FAC02F166C4C0036C1B0 /* QuickLook.framework */,
+				4460FB4A2F166C4E0036C1B0 /* QuickLookThumbnailing.framework */,
+				4460FA742F166C4B0036C1B0 /* RealityFoundation.framework */,
+				4460FA722F166C4B0036C1B0 /* RealityKit.framework */,
+				4460F9992F166C490036C1B0 /* RelevanceKit.framework */,
+				4460F98D2F166C490036C1B0 /* ReplayKit.framework */,
+				4460FAFF2F166C4D0036C1B0 /* RoomPlan.framework */,
+				4460FBA92F166C4F0036C1B0 /* SafariServices.framework */,
+				4460FB922F166C4F0036C1B0 /* SafetyKit.framework */,
+				4460F99F2F166C490036C1B0 /* SceneKit.framework */,
+				4460FA342F166C4A0036C1B0 /* ScreenTime.framework */,
+				4460FB292F166C4D0036C1B0 /* SecureElementCredential.framework */,
+				4460FB8E2F166C4F0036C1B0 /* Security.framework */,
+				4460FBA12F166C4F0036C1B0 /* SecurityUI.framework */,
+				4460F9D82F166C490036C1B0 /* SensitiveContentAnalysis.framework */,
+				4460FAD12F166C4C0036C1B0 /* SensorKit.framework */,
+				4460F9972F166C490036C1B0 /* ServicesAccountLinking.framework */,
+				4460FBC72F166C500036C1B0 /* SharedWithYou.framework */,
+				4460FABD2F166C4C0036C1B0 /* SharedWithYouCore.framework */,
+				4460FB542F166C4E0036C1B0 /* ShazamKit.framework */,
+				4460FA4E2F166C4A0036C1B0 /* Social.framework */,
+				4460FB8A2F166C4F0036C1B0 /* SoundAnalysis.framework */,
+				4460FAF82F166C4D0036C1B0 /* Speech.framework */,
+				4460F9B32F166C490036C1B0 /* SpriteKit.framework */,
+				4460FBDF2F166C500036C1B0 /* StickerFoundation.framework */,
+				4460FA2B2F166C4A0036C1B0 /* StickerKit.framework */,
+				4460FB2A2F166C4D0036C1B0 /* StoreKit.framework */,
+				4460F9AE2F166C490036C1B0 /* StoreKitTest.framework */,
+				4460FAC22F166C4C0036C1B0 /* SwiftData.framework */,
+				4460FA9B2F166C4B0036C1B0 /* SwiftUI.framework */,
+				4460FB0F2F166C4D0036C1B0 /* Symbols.framework */,
+				4460F9EB2F166C490036C1B0 /* SystemConfiguration.framework */,
+				4460FAA52F166C4B0036C1B0 /* SystemExtensions.framework */,
+				4460FAF92F166C4D0036C1B0 /* TabularData.framework */,
+				4460FB602F166C4E0036C1B0 /* TelephonyMessagingKit.framework */,
+				4460FA3A2F166C4A0036C1B0 /* Testing.framework */,
+				4460FA6D2F166C4B0036C1B0 /* ThreadNetwork.framework */,
+				4460FABE2F166C4C0036C1B0 /* TipKit.framework */,
+				4460FBC22F166C500036C1B0 /* TouchController.framework */,
+				4460FA932F166C4B0036C1B0 /* Translation.framework */,
+				4460F9D02F166C490036C1B0 /* TranslationUIProvider.framework */,
+				4460F9A72F166C490036C1B0 /* Twitter.framework */,
+				4460F9DC2F166C490036C1B0 /* UIKit.framework */,
+				4460FAE82F166C4C0036C1B0 /* UniformTypeIdentifiers.framework */,
+				4460FA492F166C4A0036C1B0 /* UserNotifications.framework */,
+				4460FBE92F166C510036C1B0 /* UserNotificationsUI.framework */,
+				4460FB2B2F166C4D0036C1B0 /* VideoSubscriberAccount.framework */,
+				4460FB2C2F166C4D0036C1B0 /* VideoToolbox.framework */,
+				4460F9BC2F166C490036C1B0 /* Vision.framework */,
+				4460FAE52F166C4C0036C1B0 /* VisionKit.framework */,
+				4460FA172F166C4A0036C1B0 /* VisualIntelligence.framework */,
+				4460FA552F166C4B0036C1B0 /* WatchConnectivity.framework */,
+				4460FA452F166C4A0036C1B0 /* WeatherKit.framework */,
+				4460FA5C2F166C4B0036C1B0 /* WebKit.framework */,
+				4460FB5A2F166C4E0036C1B0 /* WidgetKit.framework */,
+				4460F9DF2F166C490036C1B0 /* WiFiAware.framework */,
+				4460FA8B2F166C4B0036C1B0 /* WiFiInfrastructure.framework */,
+				4460F9B42F166C490036C1B0 /* WirelessInsights.framework */,
+				4460FB042F166C4D0036C1B0 /* WorkoutKit.framework */,
+				4460FBD02F166C500036C1B0 /* XcodeKit.framework */,
+				4460FB3B2F166C4E0036C1B0 /* XCTest.framework */,
+				4460FA3D2F166C4A0036C1B0 /* XCUIAutomation.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +1336,9 @@
 			);
 			name = "Street-shopping-app";
 			packageProductDependencies = (
+				4460F9722F166C2B0036C1B0 /* Supabase */,
+				4460F9742F166C2F0036C1B0 /* Auth */,
+				4460F97C2F166C480036C1B0 /* Storage */,
 			);
 			productName = "Street-shopping-app";
 			productReference = 442C32FC2F1535E800EA77A9 /* Street-shopping-app.app */;
@@ -342,6 +1616,24 @@
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4460F9722F166C2B0036C1B0 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 442C330A2F15B37C00EA77A9 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		4460F9742F166C2F0036C1B0 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 442C330A2F15B37C00EA77A9 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		4460F97C2F166C480036C1B0 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 442C330A2F15B37C00EA77A9 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 442C32F42F1535E800EA77A9 /* Project object */;
 }
